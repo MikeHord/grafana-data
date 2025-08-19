@@ -1,0 +1,80 @@
+region,county,std_sites,welcome_sites,eg_sites,total_sites
+A. Pilot Sites,Greater London,5.0,0.0,0.0,5.0
+A. Pilot Sites,Cambridgeshire,2.0,0.0,0.0,2.0
+A. Pilot Sites,Norfolk,1.0,0.0,0.0,1.0
+A. Pilot Sites,Lincolnshire,1.0,0.0,0.0,1.0
+A. Pilot Sites,Derbyshire,1.0,0.0,0.0,1.0
+1. Greater London,Greater London,248.0,3.0,2.0,253.0
+2. South East England,Buckinghamshire,18.0,5.0,1.0,24.0
+2. South East England,Berkshire,17.0,5.0,0.0,22.0
+2. South East England,Kent,28.0,0.0,2.0,30.0
+2. South East England,Surrey,24.0,3.0,2.0,29.0
+2. South East England,West Sussex,14.0,0.0,2.0,16.0
+2. South East England,East Sussex,10.0,0.0,2.0,12.0
+2. South East England,Hampshire,32.0,4.0,3.0,39.0
+3. South West England & South Wales,Bristol,14.0,3.0,0.0,17.0
+3. South West England & South Wales,Somerset,12.0,1.0,3.0,16.0
+3. South West England & South Wales,Cornwall,3.0,0.0,2.0,5.0
+3. South West England & South Wales,Wiltshire,8.0,0.0,3.0,11.0
+3. South West England & South Wales,Gloucestershire,7.0,2.0,2.0,11.0
+3. South West England & South Wales,Devon,12.0,0.0,3.0,15.0
+3. South West England & South Wales,Dorset,14.0,0.0,1.0,15.0
+3. South West England & South Wales,Glamorgan,14.0,1.0,2.0,17.0
+3. South West England & South Wales,Newport,4.0,0.0,1.0,5.0
+3. South West England & South Wales,Vale of Glamorgan,4.0,0.0,0.0,4.0
+3. South West England & South Wales,South Glamorgan,0.0,1.0,0.0,1.0
+4. Wales (Central & North) and West of England,Anglesey,0.0,1.0,0.0,1.0
+4. Wales (Central & North) and West of England,Conwy,3.0,0.0,0.0,3.0
+4. Wales (Central & North) and West of England,Denbighshire (EG Sites),0.0,0.0,5.0,5.0
+4. Wales (Central & North) and West of England,Powys,2.0,0.0,2.0,4.0
+4. Wales (Central & North) and West of England,Camarthenshire,6.0,0.0,2.0,8.0
+4. Wales (Central & North) and West of England,Herefordshire (EG Sites),0.0,0.0,1.0,1.0
+4. Wales (Central & North) and West of England,Worcestershire,3.0,0.0,0.0,3.0
+5. North West England & North Wales,Cheshire,25.0,2.0,13.0,40.0
+5. North West England & North Wales,Greater Manchester,53.0,0.0,11.0,64.0
+5. North West England & North Wales,Lancashire,15.0,3.0,18.0,36.0
+5. North West England & North Wales,Merseyside,15.0,0.0,10.0,25.0
+5. North West England & North Wales,Cumbria,5.0,0.0,3.0,8.0
+6. Yorkshire & the Humber & North East England,North Yorkshire,12.0,0.0,3.0,15.0
+6. Yorkshire & the Humber & North East England,South Yorkshire,29.0,6.0,5.0,40.0
+6. Yorkshire & the Humber & North East England,West Yorkshire,37.0,4.0,13.0,54.0
+6. Yorkshire & the Humber & North East England,East Riding of Yorkshire,17.0,0.0,2.0,19.0
+6. Yorkshire & the Humber & North East England,Northumberland,1.0,0.0,0.0,1.0
+6. Yorkshire & the Humber & North East England,Tyne and Wear,21.0,0.0,5.0,26.0
+6. Yorkshire & the Humber & North East England,Durham & Cleveland,14.0,0.0,3.0,17.0
+7. Central England (Midlands),Nottinghamshire,21.0,1.0,1.0,23.0
+7. Central England (Midlands),Derbyshire,13.0,1.0,5.0,19.0
+7. Central England (Midlands),Northamptonshire,7.0,0.0,8.0,15.0
+7. Central England (Midlands),Oxfordshire,12.0,4.0,4.0,20.0
+7. Central England (Midlands),Leicestershire,9.0,4.0,1.0,14.0
+7. Central England (Midlands),Lincolnshire,12.0,0.0,1.0,13.0
+7. Central England (Midlands),Warwickshire,7.0,9.0,2.0,18.0
+7. Central England (Midlands),West Midlands,60.0,3.0,5.0,68.0
+7. Central England (Midlands),Shropshire,5.0,1.0,5.0,11.0
+7. Central England (Midlands),Staffordshire,11.0,5.0,3.0,19.0
+8. East of England,Cambridgeshire,15.0,1.0,4.0,20.0
+8. East of England,Essex,22.0,2.0,3.0,27.0
+8. East of England,Hertfordshire,16.0,1.0,1.0,18.0
+8. East of England,Norfolk,21.0,0.0,7.0,28.0
+8. East of England,Suffolk,9.0,0.0,3.0,12.0
+8. East of England,Bedfordshire,18.0,0.0,0.0,18.0
+9. Scotland - Central Belt,Ayrshire,3.0,0.0,0.0,3.0
+9. Scotland - Central Belt,City of Edinburgh ,26.0,0.0,5.0,31.0
+9. Scotland - Central Belt,Berwickshire,1.0,0.0,0.0,1.0
+9. Scotland - Central Belt,West Lothian,1.0,0.0,0.0,1.0
+9. Scotland - Central Belt,Fife,6.0,0.0,2.0,8.0
+9. Scotland - Central Belt,Perth & Kinross,3.0,0.0,0.0,3.0
+9. Scotland - Central Belt,Falkirk,5.0,0.0,0.0,5.0
+9. Scotland - Central Belt,Renfrewshire,6.0,0.0,0.0,6.0
+9. Scotland - Central Belt,East Dunbartonshire (EG Sites),0.0,0.0,1.0,1.0
+9. Scotland - Central Belt,Glasgow,26.0,0.0,2.0,28.0
+9. Scotland - Central Belt,South Lanarkshire,2.0,0.0,0.0,2.0
+9. Scotland - Central Belt,North Lanarkshire,2.0,0.0,0.0,2.0
+9. Scotland - Central Belt,Lanarkshire,2.0,1.0,1.0,4.0
+9. Scotland - Central Belt,Scottish Borders,4.0,0.0,0.0,4.0
+9. Scotland - Central Belt,Dumfries & Galloway,1.0,1.0,1.0,3.0
+10. Scotland - Highlands & Islands,Aberdeenshire,12.0,0.0,1.0,13.0
+10. Scotland - Highlands & Islands,Angus,5.0,0.0,2.0,7.0
+10. Scotland - Highlands & Islands,Highlands & Inverness,5.0,0.0,1.0,6.0
+11. Northern Ireland & Isle of Man,Northern Ireland,37.0,0.0,0.0,37.0
+11. Northern Ireland & Isle of Man,Isle of Man,2.0,0.0,0.0,2.0

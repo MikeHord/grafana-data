@@ -1,0 +1,1186 @@
+region,county,week,plan,actual,std_sites,welcome_sites,eg_sites
+A. Pilot Sites,Greater London,1,0.0,0.0,5.0,0.0,0.0
+A. Pilot Sites,Greater London,2,5.0,0.0,5.0,0.0,0.0
+A. Pilot Sites,Greater London,3,0.0,0.0,5.0,0.0,0.0
+A. Pilot Sites,Greater London,4,0.0,0.0,5.0,0.0,0.0
+A. Pilot Sites,Greater London,5,0.0,0.0,5.0,0.0,0.0
+A. Pilot Sites,Greater London,6,0.0,0.0,5.0,0.0,0.0
+A. Pilot Sites,Greater London,7,0.0,0.0,5.0,0.0,0.0
+A. Pilot Sites,Greater London,8,0.0,0.0,5.0,0.0,0.0
+A. Pilot Sites,Greater London,9,0.0,0.0,5.0,0.0,0.0
+A. Pilot Sites,Greater London,10,0.0,0.0,5.0,0.0,0.0
+A. Pilot Sites,Greater London,11,0.0,0.0,5.0,0.0,0.0
+A. Pilot Sites,Greater London,12,0.0,0.0,5.0,0.0,0.0
+A. Pilot Sites,Greater London,13,0.0,0.0,5.0,0.0,0.0
+A. Pilot Sites,Greater London,14,0.0,0.0,5.0,0.0,0.0
+A. Pilot Sites,Greater London,15,0.0,0.0,5.0,0.0,0.0
+A. Pilot Sites,Cambridgeshire,1,0.0,0.0,2.0,0.0,0.0
+A. Pilot Sites,Cambridgeshire,2,2.0,0.0,2.0,0.0,0.0
+A. Pilot Sites,Cambridgeshire,3,0.0,0.0,2.0,0.0,0.0
+A. Pilot Sites,Cambridgeshire,4,0.0,0.0,2.0,0.0,0.0
+A. Pilot Sites,Cambridgeshire,5,0.0,0.0,2.0,0.0,0.0
+A. Pilot Sites,Cambridgeshire,6,0.0,0.0,2.0,0.0,0.0
+A. Pilot Sites,Cambridgeshire,7,0.0,0.0,2.0,0.0,0.0
+A. Pilot Sites,Cambridgeshire,8,0.0,0.0,2.0,0.0,0.0
+A. Pilot Sites,Cambridgeshire,9,0.0,0.0,2.0,0.0,0.0
+A. Pilot Sites,Cambridgeshire,10,0.0,0.0,2.0,0.0,0.0
+A. Pilot Sites,Cambridgeshire,11,0.0,0.0,2.0,0.0,0.0
+A. Pilot Sites,Cambridgeshire,12,0.0,0.0,2.0,0.0,0.0
+A. Pilot Sites,Cambridgeshire,13,0.0,0.0,2.0,0.0,0.0
+A. Pilot Sites,Cambridgeshire,14,0.0,0.0,2.0,0.0,0.0
+A. Pilot Sites,Cambridgeshire,15,0.0,0.0,2.0,0.0,0.0
+A. Pilot Sites,Norfolk,1,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Norfolk,2,1.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Norfolk,3,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Norfolk,4,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Norfolk,5,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Norfolk,6,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Norfolk,7,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Norfolk,8,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Norfolk,9,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Norfolk,10,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Norfolk,11,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Norfolk,12,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Norfolk,13,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Norfolk,14,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Norfolk,15,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Lincolnshire,1,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Lincolnshire,2,1.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Lincolnshire,3,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Lincolnshire,4,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Lincolnshire,5,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Lincolnshire,6,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Lincolnshire,7,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Lincolnshire,8,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Lincolnshire,9,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Lincolnshire,10,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Lincolnshire,11,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Lincolnshire,12,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Lincolnshire,13,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Lincolnshire,14,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Lincolnshire,15,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Derbyshire,1,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Derbyshire,2,1.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Derbyshire,3,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Derbyshire,4,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Derbyshire,5,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Derbyshire,6,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Derbyshire,7,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Derbyshire,8,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Derbyshire,9,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Derbyshire,10,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Derbyshire,11,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Derbyshire,12,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Derbyshire,13,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Derbyshire,14,0.0,0.0,1.0,0.0,0.0
+A. Pilot Sites,Derbyshire,15,0.0,0.0,1.0,0.0,0.0
+1. Greater London,Greater London,1,0.0,0.0,248.0,3.0,2.0
+1. Greater London,Greater London,2,0.0,0.0,248.0,3.0,2.0
+1. Greater London,Greater London,3,0.0,0.0,248.0,3.0,2.0
+1. Greater London,Greater London,4,30.0,0.0,248.0,3.0,2.0
+1. Greater London,Greater London,5,30.0,0.0,248.0,3.0,2.0
+1. Greater London,Greater London,6,30.0,0.0,248.0,3.0,2.0
+1. Greater London,Greater London,7,27.0,0.0,248.0,3.0,2.0
+1. Greater London,Greater London,8,30.0,0.0,248.0,3.0,2.0
+1. Greater London,Greater London,9,30.0,0.0,248.0,3.0,2.0
+1. Greater London,Greater London,10,30.0,0.0,248.0,3.0,2.0
+1. Greater London,Greater London,11,30.0,0.0,248.0,3.0,2.0
+1. Greater London,Greater London,12,11.0,0.0,248.0,3.0,2.0
+1. Greater London,Greater London,13,3.0,0.0,248.0,3.0,2.0
+1. Greater London,Greater London,14,2.0,0.0,248.0,3.0,2.0
+1. Greater London,Greater London,15,0.0,0.0,248.0,3.0,2.0
+2. South East England,Buckinghamshire,1,0.0,0.0,18.0,5.0,1.0
+2. South East England,Buckinghamshire,2,0.0,0.0,18.0,5.0,1.0
+2. South East England,Buckinghamshire,3,0.0,0.0,18.0,5.0,1.0
+2. South East England,Buckinghamshire,4,15.0,0.0,18.0,5.0,1.0
+2. South East England,Buckinghamshire,5,3.0,0.0,18.0,5.0,1.0
+2. South East England,Buckinghamshire,6,0.0,0.0,18.0,5.0,1.0
+2. South East England,Buckinghamshire,7,0.0,0.0,18.0,5.0,1.0
+2. South East England,Buckinghamshire,8,0.0,0.0,18.0,5.0,1.0
+2. South East England,Buckinghamshire,9,0.0,0.0,18.0,5.0,1.0
+2. South East England,Buckinghamshire,10,0.0,0.0,18.0,5.0,1.0
+2. South East England,Buckinghamshire,11,0.0,0.0,18.0,5.0,1.0
+2. South East England,Buckinghamshire,12,0.0,0.0,18.0,5.0,1.0
+2. South East England,Buckinghamshire,13,5.0,0.0,18.0,5.0,1.0
+2. South East England,Buckinghamshire,14,1.0,0.0,18.0,5.0,1.0
+2. South East England,Buckinghamshire,15,0.0,0.0,18.0,5.0,1.0
+2. South East England,Berkshire,1,0.0,0.0,17.0,5.0,0.0
+2. South East England,Berkshire,2,0.0,0.0,17.0,5.0,0.0
+2. South East England,Berkshire,3,0.0,0.0,17.0,5.0,0.0
+2. South East England,Berkshire,4,0.0,0.0,17.0,5.0,0.0
+2. South East England,Berkshire,5,12.0,0.0,17.0,5.0,0.0
+2. South East England,Berkshire,6,5.0,0.0,17.0,5.0,0.0
+2. South East England,Berkshire,7,0.0,0.0,17.0,5.0,0.0
+2. South East England,Berkshire,8,0.0,0.0,17.0,5.0,0.0
+2. South East England,Berkshire,9,0.0,0.0,17.0,5.0,0.0
+2. South East England,Berkshire,10,0.0,0.0,17.0,5.0,0.0
+2. South East England,Berkshire,11,0.0,0.0,17.0,5.0,0.0
+2. South East England,Berkshire,12,0.0,0.0,17.0,5.0,0.0
+2. South East England,Berkshire,13,5.0,0.0,17.0,5.0,0.0
+2. South East England,Berkshire,14,0.0,0.0,17.0,5.0,0.0
+2. South East England,Berkshire,15,0.0,0.0,17.0,5.0,0.0
+2. South East England,Kent,1,0.0,0.0,28.0,0.0,2.0
+2. South East England,Kent,2,0.0,0.0,28.0,0.0,2.0
+2. South East England,Kent,3,0.0,0.0,28.0,0.0,2.0
+2. South East England,Kent,4,0.0,0.0,28.0,0.0,2.0
+2. South East England,Kent,5,0.0,0.0,28.0,0.0,2.0
+2. South East England,Kent,6,10.0,0.0,28.0,0.0,2.0
+2. South East England,Kent,7,15.0,0.0,28.0,0.0,2.0
+2. South East England,Kent,8,3.0,0.0,28.0,0.0,2.0
+2. South East England,Kent,9,0.0,0.0,28.0,0.0,2.0
+2. South East England,Kent,10,0.0,0.0,28.0,0.0,2.0
+2. South East England,Kent,11,0.0,0.0,28.0,0.0,2.0
+2. South East England,Kent,12,0.0,0.0,28.0,0.0,2.0
+2. South East England,Kent,13,0.0,0.0,28.0,0.0,2.0
+2. South East England,Kent,14,2.0,0.0,28.0,0.0,2.0
+2. South East England,Kent,15,0.0,0.0,28.0,0.0,2.0
+2. South East England,Surrey,1,0.0,0.0,24.0,3.0,2.0
+2. South East England,Surrey,2,0.0,0.0,24.0,3.0,2.0
+2. South East England,Surrey,3,0.0,0.0,24.0,3.0,2.0
+2. South East England,Surrey,4,0.0,0.0,24.0,3.0,2.0
+2. South East England,Surrey,5,0.0,0.0,24.0,3.0,2.0
+2. South East England,Surrey,6,0.0,0.0,24.0,3.0,2.0
+2. South East England,Surrey,7,0.0,0.0,24.0,3.0,2.0
+2. South East England,Surrey,8,12.0,0.0,24.0,3.0,2.0
+2. South East England,Surrey,9,12.0,0.0,24.0,3.0,2.0
+2. South East England,Surrey,10,0.0,0.0,24.0,3.0,2.0
+2. South East England,Surrey,11,0.0,0.0,24.0,3.0,2.0
+2. South East England,Surrey,12,0.0,0.0,24.0,3.0,2.0
+2. South East England,Surrey,13,3.0,0.0,24.0,3.0,2.0
+2. South East England,Surrey,14,2.0,0.0,24.0,3.0,2.0
+2. South East England,Surrey,15,0.0,0.0,24.0,3.0,2.0
+2. South East England,West Sussex,1,0.0,0.0,14.0,0.0,2.0
+2. South East England,West Sussex,2,0.0,0.0,14.0,0.0,2.0
+2. South East England,West Sussex,3,0.0,0.0,14.0,0.0,2.0
+2. South East England,West Sussex,4,0.0,0.0,14.0,0.0,2.0
+2. South East England,West Sussex,5,0.0,0.0,14.0,0.0,2.0
+2. South East England,West Sussex,6,0.0,0.0,14.0,0.0,2.0
+2. South East England,West Sussex,7,0.0,0.0,14.0,0.0,2.0
+2. South East England,West Sussex,8,0.0,0.0,14.0,0.0,2.0
+2. South East England,West Sussex,9,3.0,0.0,14.0,0.0,2.0
+2. South East England,West Sussex,10,11.0,0.0,14.0,0.0,2.0
+2. South East England,West Sussex,11,0.0,0.0,14.0,0.0,2.0
+2. South East England,West Sussex,12,0.0,0.0,14.0,0.0,2.0
+2. South East England,West Sussex,13,0.0,0.0,14.0,0.0,2.0
+2. South East England,West Sussex,14,2.0,0.0,14.0,0.0,2.0
+2. South East England,West Sussex,15,0.0,0.0,14.0,0.0,2.0
+2. South East England,East Sussex,1,0.0,0.0,10.0,0.0,2.0
+2. South East England,East Sussex,2,0.0,0.0,10.0,0.0,2.0
+2. South East England,East Sussex,3,0.0,0.0,10.0,0.0,2.0
+2. South East England,East Sussex,4,0.0,0.0,10.0,0.0,2.0
+2. South East England,East Sussex,5,0.0,0.0,10.0,0.0,2.0
+2. South East England,East Sussex,6,0.0,0.0,10.0,0.0,2.0
+2. South East England,East Sussex,7,0.0,0.0,10.0,0.0,2.0
+2. South East England,East Sussex,8,0.0,0.0,10.0,0.0,2.0
+2. South East England,East Sussex,9,0.0,0.0,10.0,0.0,2.0
+2. South East England,East Sussex,10,4.0,0.0,10.0,0.0,2.0
+2. South East England,East Sussex,11,6.0,0.0,10.0,0.0,2.0
+2. South East England,East Sussex,12,0.0,0.0,10.0,0.0,2.0
+2. South East England,East Sussex,13,0.0,0.0,10.0,0.0,2.0
+2. South East England,East Sussex,14,2.0,0.0,10.0,0.0,2.0
+2. South East England,East Sussex,15,0.0,0.0,10.0,0.0,2.0
+2. South East England,Hampshire,1,0.0,0.0,32.0,4.0,3.0
+2. South East England,Hampshire,2,0.0,0.0,32.0,4.0,3.0
+2. South East England,Hampshire,3,0.0,0.0,32.0,4.0,3.0
+2. South East England,Hampshire,4,0.0,0.0,32.0,4.0,3.0
+2. South East England,Hampshire,5,0.0,0.0,32.0,4.0,3.0
+2. South East England,Hampshire,6,0.0,0.0,32.0,4.0,3.0
+2. South East England,Hampshire,7,0.0,0.0,32.0,4.0,3.0
+2. South East England,Hampshire,8,0.0,0.0,32.0,4.0,3.0
+2. South East England,Hampshire,9,0.0,0.0,32.0,4.0,3.0
+2. South East England,Hampshire,10,0.0,0.0,32.0,4.0,3.0
+2. South East England,Hampshire,11,14.0,0.0,32.0,4.0,3.0
+2. South East England,Hampshire,12,18.0,0.0,32.0,4.0,3.0
+2. South East England,Hampshire,13,4.0,0.0,32.0,4.0,3.0
+2. South East England,Hampshire,14,3.0,0.0,32.0,4.0,3.0
+2. South East England,Hampshire,15,0.0,0.0,32.0,4.0,3.0
+3. South West England & South Wales,Bristol,1,0.0,0.0,14.0,3.0,0.0
+3. South West England & South Wales,Bristol,2,0.0,0.0,14.0,3.0,0.0
+3. South West England & South Wales,Bristol,3,0.0,0.0,14.0,3.0,0.0
+3. South West England & South Wales,Bristol,4,0.0,0.0,14.0,3.0,0.0
+3. South West England & South Wales,Bristol,5,0.0,0.0,14.0,3.0,0.0
+3. South West England & South Wales,Bristol,6,14.0,0.0,14.0,3.0,0.0
+3. South West England & South Wales,Bristol,7,0.0,0.0,14.0,3.0,0.0
+3. South West England & South Wales,Bristol,8,0.0,0.0,14.0,3.0,0.0
+3. South West England & South Wales,Bristol,9,0.0,0.0,14.0,3.0,0.0
+3. South West England & South Wales,Bristol,10,0.0,0.0,14.0,3.0,0.0
+3. South West England & South Wales,Bristol,11,0.0,0.0,14.0,3.0,0.0
+3. South West England & South Wales,Bristol,12,0.0,0.0,14.0,3.0,0.0
+3. South West England & South Wales,Bristol,13,3.0,0.0,14.0,3.0,0.0
+3. South West England & South Wales,Bristol,14,0.0,0.0,14.0,3.0,0.0
+3. South West England & South Wales,Bristol,15,0.0,0.0,14.0,3.0,0.0
+3. South West England & South Wales,Somerset,1,0.0,0.0,12.0,1.0,3.0
+3. South West England & South Wales,Somerset,2,0.0,0.0,12.0,1.0,3.0
+3. South West England & South Wales,Somerset,3,0.0,0.0,12.0,1.0,3.0
+3. South West England & South Wales,Somerset,4,0.0,0.0,12.0,1.0,3.0
+3. South West England & South Wales,Somerset,5,0.0,0.0,12.0,1.0,3.0
+3. South West England & South Wales,Somerset,6,0.0,0.0,12.0,1.0,3.0
+3. South West England & South Wales,Somerset,7,12.0,0.0,12.0,1.0,3.0
+3. South West England & South Wales,Somerset,8,0.0,0.0,12.0,1.0,3.0
+3. South West England & South Wales,Somerset,9,0.0,0.0,12.0,1.0,3.0
+3. South West England & South Wales,Somerset,10,0.0,0.0,12.0,1.0,3.0
+3. South West England & South Wales,Somerset,11,0.0,0.0,12.0,1.0,3.0
+3. South West England & South Wales,Somerset,12,0.0,0.0,12.0,1.0,3.0
+3. South West England & South Wales,Somerset,13,1.0,0.0,12.0,1.0,3.0
+3. South West England & South Wales,Somerset,14,3.0,0.0,12.0,1.0,3.0
+3. South West England & South Wales,Somerset,15,0.0,0.0,12.0,1.0,3.0
+3. South West England & South Wales,Cornwall,1,0.0,0.0,3.0,0.0,2.0
+3. South West England & South Wales,Cornwall,2,0.0,0.0,3.0,0.0,2.0
+3. South West England & South Wales,Cornwall,3,0.0,0.0,3.0,0.0,2.0
+3. South West England & South Wales,Cornwall,4,0.0,0.0,3.0,0.0,2.0
+3. South West England & South Wales,Cornwall,5,0.0,0.0,3.0,0.0,2.0
+3. South West England & South Wales,Cornwall,6,0.0,0.0,3.0,0.0,2.0
+3. South West England & South Wales,Cornwall,7,3.0,0.0,3.0,0.0,2.0
+3. South West England & South Wales,Cornwall,8,0.0,0.0,3.0,0.0,2.0
+3. South West England & South Wales,Cornwall,9,0.0,0.0,3.0,0.0,2.0
+3. South West England & South Wales,Cornwall,10,0.0,0.0,3.0,0.0,2.0
+3. South West England & South Wales,Cornwall,11,0.0,0.0,3.0,0.0,2.0
+3. South West England & South Wales,Cornwall,12,0.0,0.0,3.0,0.0,2.0
+3. South West England & South Wales,Cornwall,13,0.0,0.0,3.0,0.0,2.0
+3. South West England & South Wales,Cornwall,14,2.0,0.0,3.0,0.0,2.0
+3. South West England & South Wales,Cornwall,15,0.0,0.0,3.0,0.0,2.0
+3. South West England & South Wales,Wiltshire,1,0.0,0.0,8.0,0.0,3.0
+3. South West England & South Wales,Wiltshire,2,0.0,0.0,8.0,0.0,3.0
+3. South West England & South Wales,Wiltshire,3,0.0,0.0,8.0,0.0,3.0
+3. South West England & South Wales,Wiltshire,4,0.0,0.0,8.0,0.0,3.0
+3. South West England & South Wales,Wiltshire,5,0.0,0.0,8.0,0.0,3.0
+3. South West England & South Wales,Wiltshire,6,0.0,0.0,8.0,0.0,3.0
+3. South West England & South Wales,Wiltshire,7,0.0,0.0,8.0,0.0,3.0
+3. South West England & South Wales,Wiltshire,8,8.0,0.0,8.0,0.0,3.0
+3. South West England & South Wales,Wiltshire,9,0.0,0.0,8.0,0.0,3.0
+3. South West England & South Wales,Wiltshire,10,0.0,0.0,8.0,0.0,3.0
+3. South West England & South Wales,Wiltshire,11,0.0,0.0,8.0,0.0,3.0
+3. South West England & South Wales,Wiltshire,12,0.0,0.0,8.0,0.0,3.0
+3. South West England & South Wales,Wiltshire,13,0.0,0.0,8.0,0.0,3.0
+3. South West England & South Wales,Wiltshire,14,3.0,0.0,8.0,0.0,3.0
+3. South West England & South Wales,Wiltshire,15,0.0,0.0,8.0,0.0,3.0
+3. South West England & South Wales,Gloucestershire,1,0.0,0.0,7.0,2.0,2.0
+3. South West England & South Wales,Gloucestershire,2,0.0,0.0,7.0,2.0,2.0
+3. South West England & South Wales,Gloucestershire,3,0.0,0.0,7.0,2.0,2.0
+3. South West England & South Wales,Gloucestershire,4,0.0,0.0,7.0,2.0,2.0
+3. South West England & South Wales,Gloucestershire,5,0.0,0.0,7.0,2.0,2.0
+3. South West England & South Wales,Gloucestershire,6,0.0,0.0,7.0,2.0,2.0
+3. South West England & South Wales,Gloucestershire,7,0.0,0.0,7.0,2.0,2.0
+3. South West England & South Wales,Gloucestershire,8,7.0,0.0,7.0,2.0,2.0
+3. South West England & South Wales,Gloucestershire,9,0.0,0.0,7.0,2.0,2.0
+3. South West England & South Wales,Gloucestershire,10,0.0,0.0,7.0,2.0,2.0
+3. South West England & South Wales,Gloucestershire,11,0.0,0.0,7.0,2.0,2.0
+3. South West England & South Wales,Gloucestershire,12,0.0,0.0,7.0,2.0,2.0
+3. South West England & South Wales,Gloucestershire,13,2.0,0.0,7.0,2.0,2.0
+3. South West England & South Wales,Gloucestershire,14,2.0,0.0,7.0,2.0,2.0
+3. South West England & South Wales,Gloucestershire,15,0.0,0.0,7.0,2.0,2.0
+3. South West England & South Wales,Devon,1,0.0,0.0,12.0,0.0,3.0
+3. South West England & South Wales,Devon,2,0.0,0.0,12.0,0.0,3.0
+3. South West England & South Wales,Devon,3,0.0,0.0,12.0,0.0,3.0
+3. South West England & South Wales,Devon,4,0.0,0.0,12.0,0.0,3.0
+3. South West England & South Wales,Devon,5,0.0,0.0,12.0,0.0,3.0
+3. South West England & South Wales,Devon,6,0.0,0.0,12.0,0.0,3.0
+3. South West England & South Wales,Devon,7,0.0,0.0,12.0,0.0,3.0
+3. South West England & South Wales,Devon,8,0.0,0.0,12.0,0.0,3.0
+3. South West England & South Wales,Devon,9,12.0,0.0,12.0,0.0,3.0
+3. South West England & South Wales,Devon,10,0.0,0.0,12.0,0.0,3.0
+3. South West England & South Wales,Devon,11,0.0,0.0,12.0,0.0,3.0
+3. South West England & South Wales,Devon,12,0.0,0.0,12.0,0.0,3.0
+3. South West England & South Wales,Devon,13,0.0,0.0,12.0,0.0,3.0
+3. South West England & South Wales,Devon,14,3.0,0.0,12.0,0.0,3.0
+3. South West England & South Wales,Devon,15,0.0,0.0,12.0,0.0,3.0
+3. South West England & South Wales,Dorset,1,0.0,0.0,14.0,0.0,1.0
+3. South West England & South Wales,Dorset,2,0.0,0.0,14.0,0.0,1.0
+3. South West England & South Wales,Dorset,3,0.0,0.0,14.0,0.0,1.0
+3. South West England & South Wales,Dorset,4,0.0,0.0,14.0,0.0,1.0
+3. South West England & South Wales,Dorset,5,0.0,0.0,14.0,0.0,1.0
+3. South West England & South Wales,Dorset,6,0.0,0.0,14.0,0.0,1.0
+3. South West England & South Wales,Dorset,7,0.0,0.0,14.0,0.0,1.0
+3. South West England & South Wales,Dorset,8,0.0,0.0,14.0,0.0,1.0
+3. South West England & South Wales,Dorset,9,0.0,0.0,14.0,0.0,1.0
+3. South West England & South Wales,Dorset,10,14.0,0.0,14.0,0.0,1.0
+3. South West England & South Wales,Dorset,11,0.0,0.0,14.0,0.0,1.0
+3. South West England & South Wales,Dorset,12,0.0,0.0,14.0,0.0,1.0
+3. South West England & South Wales,Dorset,13,0.0,0.0,14.0,0.0,1.0
+3. South West England & South Wales,Dorset,14,1.0,0.0,14.0,0.0,1.0
+3. South West England & South Wales,Dorset,15,0.0,0.0,14.0,0.0,1.0
+3. South West England & South Wales,Glamorgan,1,0.0,0.0,14.0,1.0,2.0
+3. South West England & South Wales,Glamorgan,2,0.0,0.0,14.0,1.0,2.0
+3. South West England & South Wales,Glamorgan,3,0.0,0.0,14.0,1.0,2.0
+3. South West England & South Wales,Glamorgan,4,0.0,0.0,14.0,1.0,2.0
+3. South West England & South Wales,Glamorgan,5,0.0,0.0,14.0,1.0,2.0
+3. South West England & South Wales,Glamorgan,6,0.0,0.0,14.0,1.0,2.0
+3. South West England & South Wales,Glamorgan,7,0.0,0.0,14.0,1.0,2.0
+3. South West England & South Wales,Glamorgan,8,0.0,0.0,14.0,1.0,2.0
+3. South West England & South Wales,Glamorgan,9,0.0,0.0,14.0,1.0,2.0
+3. South West England & South Wales,Glamorgan,10,0.0,0.0,14.0,1.0,2.0
+3. South West England & South Wales,Glamorgan,11,14.0,0.0,14.0,1.0,2.0
+3. South West England & South Wales,Glamorgan,12,0.0,0.0,14.0,1.0,2.0
+3. South West England & South Wales,Glamorgan,13,0.0,0.0,14.0,1.0,2.0
+3. South West England & South Wales,Glamorgan,14,2.0,0.0,14.0,1.0,2.0
+3. South West England & South Wales,Glamorgan,15,0.0,0.0,14.0,1.0,2.0
+3. South West England & South Wales,Newport,1,0.0,0.0,4.0,0.0,1.0
+3. South West England & South Wales,Newport,2,0.0,0.0,4.0,0.0,1.0
+3. South West England & South Wales,Newport,3,0.0,0.0,4.0,0.0,1.0
+3. South West England & South Wales,Newport,4,0.0,0.0,4.0,0.0,1.0
+3. South West England & South Wales,Newport,5,0.0,0.0,4.0,0.0,1.0
+3. South West England & South Wales,Newport,6,0.0,0.0,4.0,0.0,1.0
+3. South West England & South Wales,Newport,7,0.0,0.0,4.0,0.0,1.0
+3. South West England & South Wales,Newport,8,0.0,0.0,4.0,0.0,1.0
+3. South West England & South Wales,Newport,9,0.0,0.0,4.0,0.0,1.0
+3. South West England & South Wales,Newport,10,0.0,0.0,4.0,0.0,1.0
+3. South West England & South Wales,Newport,11,0.0,0.0,4.0,0.0,1.0
+3. South West England & South Wales,Newport,12,4.0,0.0,4.0,0.0,1.0
+3. South West England & South Wales,Newport,13,0.0,0.0,4.0,0.0,1.0
+3. South West England & South Wales,Newport,14,1.0,0.0,4.0,0.0,1.0
+3. South West England & South Wales,Newport,15,0.0,0.0,4.0,0.0,1.0
+3. South West England & South Wales,Vale of Glamorgan,1,0.0,0.0,4.0,0.0,0.0
+3. South West England & South Wales,Vale of Glamorgan,2,0.0,0.0,4.0,0.0,0.0
+3. South West England & South Wales,Vale of Glamorgan,3,0.0,0.0,4.0,0.0,0.0
+3. South West England & South Wales,Vale of Glamorgan,4,0.0,0.0,4.0,0.0,0.0
+3. South West England & South Wales,Vale of Glamorgan,5,0.0,0.0,4.0,0.0,0.0
+3. South West England & South Wales,Vale of Glamorgan,6,0.0,0.0,4.0,0.0,0.0
+3. South West England & South Wales,Vale of Glamorgan,7,0.0,0.0,4.0,0.0,0.0
+3. South West England & South Wales,Vale of Glamorgan,8,0.0,0.0,4.0,0.0,0.0
+3. South West England & South Wales,Vale of Glamorgan,9,0.0,0.0,4.0,0.0,0.0
+3. South West England & South Wales,Vale of Glamorgan,10,0.0,0.0,4.0,0.0,0.0
+3. South West England & South Wales,Vale of Glamorgan,11,0.0,0.0,4.0,0.0,0.0
+3. South West England & South Wales,Vale of Glamorgan,12,4.0,0.0,4.0,0.0,0.0
+3. South West England & South Wales,Vale of Glamorgan,13,0.0,0.0,4.0,0.0,0.0
+3. South West England & South Wales,Vale of Glamorgan,14,0.0,0.0,4.0,0.0,0.0
+3. South West England & South Wales,Vale of Glamorgan,15,0.0,0.0,4.0,0.0,0.0
+3. South West England & South Wales,South Glamorgan,1,0.0,0.0,0.0,1.0,0.0
+3. South West England & South Wales,South Glamorgan,2,0.0,0.0,0.0,1.0,0.0
+3. South West England & South Wales,South Glamorgan,3,0.0,0.0,0.0,1.0,0.0
+3. South West England & South Wales,South Glamorgan,4,0.0,0.0,0.0,1.0,0.0
+3. South West England & South Wales,South Glamorgan,5,0.0,0.0,0.0,1.0,0.0
+3. South West England & South Wales,South Glamorgan,6,0.0,0.0,0.0,1.0,0.0
+3. South West England & South Wales,South Glamorgan,7,0.0,0.0,0.0,1.0,0.0
+3. South West England & South Wales,South Glamorgan,8,0.0,0.0,0.0,1.0,0.0
+3. South West England & South Wales,South Glamorgan,9,0.0,0.0,0.0,1.0,0.0
+3. South West England & South Wales,South Glamorgan,10,0.0,0.0,0.0,1.0,0.0
+3. South West England & South Wales,South Glamorgan,11,0.0,0.0,0.0,1.0,0.0
+3. South West England & South Wales,South Glamorgan,12,0.0,0.0,0.0,1.0,0.0
+3. South West England & South Wales,South Glamorgan,13,2.0,0.0,0.0,1.0,0.0
+3. South West England & South Wales,South Glamorgan,14,0.0,0.0,0.0,1.0,0.0
+3. South West England & South Wales,South Glamorgan,15,0.0,0.0,0.0,1.0,0.0
+4. Wales (Central & North) and West of England,Anglesey,1,0.0,0.0,0.0,1.0,0.0
+4. Wales (Central & North) and West of England,Anglesey,2,0.0,0.0,0.0,1.0,0.0
+4. Wales (Central & North) and West of England,Anglesey,3,0.0,0.0,0.0,1.0,0.0
+4. Wales (Central & North) and West of England,Anglesey,4,0.0,0.0,0.0,1.0,0.0
+4. Wales (Central & North) and West of England,Anglesey,5,0.0,0.0,0.0,1.0,0.0
+4. Wales (Central & North) and West of England,Anglesey,6,0.0,0.0,0.0,1.0,0.0
+4. Wales (Central & North) and West of England,Anglesey,7,0.0,0.0,0.0,1.0,0.0
+4. Wales (Central & North) and West of England,Anglesey,8,0.0,0.0,0.0,1.0,0.0
+4. Wales (Central & North) and West of England,Anglesey,9,0.0,0.0,0.0,1.0,0.0
+4. Wales (Central & North) and West of England,Anglesey,10,0.0,0.0,0.0,1.0,0.0
+4. Wales (Central & North) and West of England,Anglesey,11,0.0,0.0,0.0,1.0,0.0
+4. Wales (Central & North) and West of England,Anglesey,12,0.0,0.0,0.0,1.0,0.0
+4. Wales (Central & North) and West of England,Anglesey,13,1.0,0.0,0.0,1.0,0.0
+4. Wales (Central & North) and West of England,Anglesey,14,0.0,0.0,0.0,1.0,0.0
+4. Wales (Central & North) and West of England,Anglesey,15,0.0,0.0,0.0,1.0,0.0
+4. Wales (Central & North) and West of England,Conwy,1,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Conwy,2,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Conwy,3,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Conwy,4,3.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Conwy,5,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Conwy,6,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Conwy,7,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Conwy,8,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Conwy,9,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Conwy,10,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Conwy,11,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Conwy,12,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Conwy,13,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Conwy,14,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Conwy,15,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Denbighshire (EG Sites),1,0.0,0.0,0.0,0.0,5.0
+4. Wales (Central & North) and West of England,Denbighshire (EG Sites),2,0.0,0.0,0.0,0.0,5.0
+4. Wales (Central & North) and West of England,Denbighshire (EG Sites),3,0.0,0.0,0.0,0.0,5.0
+4. Wales (Central & North) and West of England,Denbighshire (EG Sites),4,0.0,0.0,0.0,0.0,5.0
+4. Wales (Central & North) and West of England,Denbighshire (EG Sites),5,0.0,0.0,0.0,0.0,5.0
+4. Wales (Central & North) and West of England,Denbighshire (EG Sites),6,0.0,0.0,0.0,0.0,5.0
+4. Wales (Central & North) and West of England,Denbighshire (EG Sites),7,0.0,0.0,0.0,0.0,5.0
+4. Wales (Central & North) and West of England,Denbighshire (EG Sites),8,0.0,0.0,0.0,0.0,5.0
+4. Wales (Central & North) and West of England,Denbighshire (EG Sites),9,0.0,0.0,0.0,0.0,5.0
+4. Wales (Central & North) and West of England,Denbighshire (EG Sites),10,0.0,0.0,0.0,0.0,5.0
+4. Wales (Central & North) and West of England,Denbighshire (EG Sites),11,0.0,0.0,0.0,0.0,5.0
+4. Wales (Central & North) and West of England,Denbighshire (EG Sites),12,0.0,0.0,0.0,0.0,5.0
+4. Wales (Central & North) and West of England,Denbighshire (EG Sites),13,0.0,0.0,0.0,0.0,5.0
+4. Wales (Central & North) and West of England,Denbighshire (EG Sites),14,5.0,0.0,0.0,0.0,5.0
+4. Wales (Central & North) and West of England,Denbighshire (EG Sites),15,0.0,0.0,0.0,0.0,5.0
+4. Wales (Central & North) and West of England,Powys,1,0.0,0.0,2.0,0.0,2.0
+4. Wales (Central & North) and West of England,Powys,2,0.0,0.0,2.0,0.0,2.0
+4. Wales (Central & North) and West of England,Powys,3,0.0,0.0,2.0,0.0,2.0
+4. Wales (Central & North) and West of England,Powys,4,2.0,0.0,2.0,0.0,2.0
+4. Wales (Central & North) and West of England,Powys,5,0.0,0.0,2.0,0.0,2.0
+4. Wales (Central & North) and West of England,Powys,6,0.0,0.0,2.0,0.0,2.0
+4. Wales (Central & North) and West of England,Powys,7,0.0,0.0,2.0,0.0,2.0
+4. Wales (Central & North) and West of England,Powys,8,0.0,0.0,2.0,0.0,2.0
+4. Wales (Central & North) and West of England,Powys,9,0.0,0.0,2.0,0.0,2.0
+4. Wales (Central & North) and West of England,Powys,10,0.0,0.0,2.0,0.0,2.0
+4. Wales (Central & North) and West of England,Powys,11,0.0,0.0,2.0,0.0,2.0
+4. Wales (Central & North) and West of England,Powys,12,0.0,0.0,2.0,0.0,2.0
+4. Wales (Central & North) and West of England,Powys,13,0.0,0.0,2.0,0.0,2.0
+4. Wales (Central & North) and West of England,Powys,14,2.0,0.0,2.0,0.0,2.0
+4. Wales (Central & North) and West of England,Powys,15,0.0,0.0,2.0,0.0,2.0
+4. Wales (Central & North) and West of England,Camarthenshire,1,0.0,0.0,6.0,0.0,2.0
+4. Wales (Central & North) and West of England,Camarthenshire,2,0.0,0.0,6.0,0.0,2.0
+4. Wales (Central & North) and West of England,Camarthenshire,3,0.0,0.0,6.0,0.0,2.0
+4. Wales (Central & North) and West of England,Camarthenshire,4,6.0,0.0,6.0,0.0,2.0
+4. Wales (Central & North) and West of England,Camarthenshire,5,0.0,0.0,6.0,0.0,2.0
+4. Wales (Central & North) and West of England,Camarthenshire,6,0.0,0.0,6.0,0.0,2.0
+4. Wales (Central & North) and West of England,Camarthenshire,7,0.0,0.0,6.0,0.0,2.0
+4. Wales (Central & North) and West of England,Camarthenshire,8,0.0,0.0,6.0,0.0,2.0
+4. Wales (Central & North) and West of England,Camarthenshire,9,0.0,0.0,6.0,0.0,2.0
+4. Wales (Central & North) and West of England,Camarthenshire,10,0.0,0.0,6.0,0.0,2.0
+4. Wales (Central & North) and West of England,Camarthenshire,11,0.0,0.0,6.0,0.0,2.0
+4. Wales (Central & North) and West of England,Camarthenshire,12,0.0,0.0,6.0,0.0,2.0
+4. Wales (Central & North) and West of England,Camarthenshire,13,0.0,0.0,6.0,0.0,2.0
+4. Wales (Central & North) and West of England,Camarthenshire,14,2.0,0.0,6.0,0.0,2.0
+4. Wales (Central & North) and West of England,Camarthenshire,15,0.0,0.0,6.0,0.0,2.0
+4. Wales (Central & North) and West of England,Herefordshire (EG Sites),1,0.0,0.0,0.0,0.0,1.0
+4. Wales (Central & North) and West of England,Herefordshire (EG Sites),2,0.0,0.0,0.0,0.0,1.0
+4. Wales (Central & North) and West of England,Herefordshire (EG Sites),3,0.0,0.0,0.0,0.0,1.0
+4. Wales (Central & North) and West of England,Herefordshire (EG Sites),4,0.0,0.0,0.0,0.0,1.0
+4. Wales (Central & North) and West of England,Herefordshire (EG Sites),5,0.0,0.0,0.0,0.0,1.0
+4. Wales (Central & North) and West of England,Herefordshire (EG Sites),6,0.0,0.0,0.0,0.0,1.0
+4. Wales (Central & North) and West of England,Herefordshire (EG Sites),7,0.0,0.0,0.0,0.0,1.0
+4. Wales (Central & North) and West of England,Herefordshire (EG Sites),8,0.0,0.0,0.0,0.0,1.0
+4. Wales (Central & North) and West of England,Herefordshire (EG Sites),9,0.0,0.0,0.0,0.0,1.0
+4. Wales (Central & North) and West of England,Herefordshire (EG Sites),10,0.0,0.0,0.0,0.0,1.0
+4. Wales (Central & North) and West of England,Herefordshire (EG Sites),11,0.0,0.0,0.0,0.0,1.0
+4. Wales (Central & North) and West of England,Herefordshire (EG Sites),12,0.0,0.0,0.0,0.0,1.0
+4. Wales (Central & North) and West of England,Herefordshire (EG Sites),13,0.0,0.0,0.0,0.0,1.0
+4. Wales (Central & North) and West of England,Herefordshire (EG Sites),14,1.0,0.0,0.0,0.0,1.0
+4. Wales (Central & North) and West of England,Herefordshire (EG Sites),15,0.0,0.0,0.0,0.0,1.0
+4. Wales (Central & North) and West of England,Worcestershire,1,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Worcestershire,2,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Worcestershire,3,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Worcestershire,4,3.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Worcestershire,5,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Worcestershire,6,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Worcestershire,7,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Worcestershire,8,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Worcestershire,9,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Worcestershire,10,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Worcestershire,11,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Worcestershire,12,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Worcestershire,13,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Worcestershire,14,0.0,0.0,3.0,0.0,0.0
+4. Wales (Central & North) and West of England,Worcestershire,15,0.0,0.0,3.0,0.0,0.0
+5. North West England & North Wales,Cheshire,1,0.0,0.0,25.0,2.0,13.0
+5. North West England & North Wales,Cheshire,2,0.0,0.0,25.0,2.0,13.0
+5. North West England & North Wales,Cheshire,3,0.0,0.0,25.0,2.0,13.0
+5. North West England & North Wales,Cheshire,4,0.0,0.0,25.0,2.0,13.0
+5. North West England & North Wales,Cheshire,5,16.0,0.0,25.0,2.0,13.0
+5. North West England & North Wales,Cheshire,6,9.0,0.0,25.0,2.0,13.0
+5. North West England & North Wales,Cheshire,7,0.0,0.0,25.0,2.0,13.0
+5. North West England & North Wales,Cheshire,8,0.0,0.0,25.0,2.0,13.0
+5. North West England & North Wales,Cheshire,9,0.0,0.0,25.0,2.0,13.0
+5. North West England & North Wales,Cheshire,10,0.0,0.0,25.0,2.0,13.0
+5. North West England & North Wales,Cheshire,11,0.0,0.0,25.0,2.0,13.0
+5. North West England & North Wales,Cheshire,12,0.0,0.0,25.0,2.0,13.0
+5. North West England & North Wales,Cheshire,13,2.0,0.0,25.0,2.0,13.0
+5. North West England & North Wales,Cheshire,14,13.0,0.0,25.0,2.0,13.0
+5. North West England & North Wales,Cheshire,15,0.0,0.0,25.0,2.0,13.0
+5. North West England & North Wales,Greater Manchester,1,0.0,0.0,53.0,0.0,11.0
+5. North West England & North Wales,Greater Manchester,2,0.0,0.0,53.0,0.0,11.0
+5. North West England & North Wales,Greater Manchester,3,0.0,0.0,53.0,0.0,11.0
+5. North West England & North Wales,Greater Manchester,4,0.0,0.0,53.0,0.0,11.0
+5. North West England & North Wales,Greater Manchester,5,0.0,0.0,53.0,0.0,11.0
+5. North West England & North Wales,Greater Manchester,6,6.0,0.0,53.0,0.0,11.0
+5. North West England & North Wales,Greater Manchester,7,15.0,0.0,53.0,0.0,11.0
+5. North West England & North Wales,Greater Manchester,8,15.0,0.0,53.0,0.0,11.0
+5. North West England & North Wales,Greater Manchester,9,15.0,0.0,53.0,0.0,11.0
+5. North West England & North Wales,Greater Manchester,10,2.0,0.0,53.0,0.0,11.0
+5. North West England & North Wales,Greater Manchester,11,0.0,0.0,53.0,0.0,11.0
+5. North West England & North Wales,Greater Manchester,12,0.0,0.0,53.0,0.0,11.0
+5. North West England & North Wales,Greater Manchester,13,0.0,0.0,53.0,0.0,11.0
+5. North West England & North Wales,Greater Manchester,14,11.0,0.0,53.0,0.0,11.0
+5. North West England & North Wales,Greater Manchester,15,0.0,0.0,53.0,0.0,11.0
+5. North West England & North Wales,Lancashire,1,0.0,0.0,15.0,3.0,18.0
+5. North West England & North Wales,Lancashire,2,0.0,0.0,15.0,3.0,18.0
+5. North West England & North Wales,Lancashire,3,0.0,0.0,15.0,3.0,18.0
+5. North West England & North Wales,Lancashire,4,0.0,0.0,15.0,3.0,18.0
+5. North West England & North Wales,Lancashire,5,0.0,0.0,15.0,3.0,18.0
+5. North West England & North Wales,Lancashire,6,0.0,0.0,15.0,3.0,18.0
+5. North West England & North Wales,Lancashire,7,0.0,0.0,15.0,3.0,18.0
+5. North West England & North Wales,Lancashire,8,0.0,0.0,15.0,3.0,18.0
+5. North West England & North Wales,Lancashire,9,0.0,0.0,15.0,3.0,18.0
+5. North West England & North Wales,Lancashire,10,12.0,0.0,15.0,3.0,18.0
+5. North West England & North Wales,Lancashire,11,3.0,0.0,15.0,3.0,18.0
+5. North West England & North Wales,Lancashire,12,0.0,0.0,15.0,3.0,18.0
+5. North West England & North Wales,Lancashire,13,3.0,0.0,15.0,3.0,18.0
+5. North West England & North Wales,Lancashire,14,0.0,0.0,15.0,3.0,18.0
+5. North West England & North Wales,Lancashire,15,18.0,0.0,15.0,3.0,18.0
+5. North West England & North Wales,Merseyside,1,0.0,0.0,15.0,0.0,10.0
+5. North West England & North Wales,Merseyside,2,0.0,0.0,15.0,0.0,10.0
+5. North West England & North Wales,Merseyside,3,0.0,0.0,15.0,0.0,10.0
+5. North West England & North Wales,Merseyside,4,0.0,0.0,15.0,0.0,10.0
+5. North West England & North Wales,Merseyside,5,0.0,0.0,15.0,0.0,10.0
+5. North West England & North Wales,Merseyside,6,0.0,0.0,15.0,0.0,10.0
+5. North West England & North Wales,Merseyside,7,0.0,0.0,15.0,0.0,10.0
+5. North West England & North Wales,Merseyside,8,0.0,0.0,15.0,0.0,10.0
+5. North West England & North Wales,Merseyside,9,0.0,0.0,15.0,0.0,10.0
+5. North West England & North Wales,Merseyside,10,0.0,0.0,15.0,0.0,10.0
+5. North West England & North Wales,Merseyside,11,12.0,0.0,15.0,0.0,10.0
+5. North West England & North Wales,Merseyside,12,3.0,0.0,15.0,0.0,10.0
+5. North West England & North Wales,Merseyside,13,0.0,0.0,15.0,0.0,10.0
+5. North West England & North Wales,Merseyside,14,0.0,0.0,15.0,0.0,10.0
+5. North West England & North Wales,Merseyside,15,10.0,0.0,15.0,0.0,10.0
+5. North West England & North Wales,Cumbria,1,0.0,0.0,5.0,0.0,3.0
+5. North West England & North Wales,Cumbria,2,0.0,0.0,5.0,0.0,3.0
+5. North West England & North Wales,Cumbria,3,0.0,0.0,5.0,0.0,3.0
+5. North West England & North Wales,Cumbria,4,0.0,0.0,5.0,0.0,3.0
+5. North West England & North Wales,Cumbria,5,0.0,0.0,5.0,0.0,3.0
+5. North West England & North Wales,Cumbria,6,0.0,0.0,5.0,0.0,3.0
+5. North West England & North Wales,Cumbria,7,0.0,0.0,5.0,0.0,3.0
+5. North West England & North Wales,Cumbria,8,0.0,0.0,5.0,0.0,3.0
+5. North West England & North Wales,Cumbria,9,0.0,0.0,5.0,0.0,3.0
+5. North West England & North Wales,Cumbria,10,0.0,0.0,5.0,0.0,3.0
+5. North West England & North Wales,Cumbria,11,0.0,0.0,5.0,0.0,3.0
+5. North West England & North Wales,Cumbria,12,5.0,0.0,5.0,0.0,3.0
+5. North West England & North Wales,Cumbria,13,0.0,0.0,5.0,0.0,3.0
+5. North West England & North Wales,Cumbria,14,3.0,0.0,5.0,0.0,3.0
+5. North West England & North Wales,Cumbria,15,0.0,0.0,5.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,North Yorkshire,1,0.0,0.0,12.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,North Yorkshire,2,0.0,0.0,12.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,North Yorkshire,3,0.0,0.0,12.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,North Yorkshire,4,12.0,0.0,12.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,North Yorkshire,5,0.0,0.0,12.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,North Yorkshire,6,0.0,0.0,12.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,North Yorkshire,7,0.0,0.0,12.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,North Yorkshire,8,0.0,0.0,12.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,North Yorkshire,9,0.0,0.0,12.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,North Yorkshire,10,0.0,0.0,12.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,North Yorkshire,11,0.0,0.0,12.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,North Yorkshire,12,0.0,0.0,12.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,North Yorkshire,13,0.0,0.0,12.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,North Yorkshire,14,3.0,0.0,12.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,North Yorkshire,15,0.0,0.0,12.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,South Yorkshire,1,0.0,0.0,29.0,6.0,5.0
+6. Yorkshire & the Humber & North East England,South Yorkshire,2,0.0,0.0,29.0,6.0,5.0
+6. Yorkshire & the Humber & North East England,South Yorkshire,3,0.0,0.0,29.0,6.0,5.0
+6. Yorkshire & the Humber & North East England,South Yorkshire,4,3.0,0.0,29.0,6.0,5.0
+6. Yorkshire & the Humber & North East England,South Yorkshire,5,15.0,0.0,29.0,6.0,5.0
+6. Yorkshire & the Humber & North East England,South Yorkshire,6,11.0,0.0,29.0,6.0,5.0
+6. Yorkshire & the Humber & North East England,South Yorkshire,7,0.0,0.0,29.0,6.0,5.0
+6. Yorkshire & the Humber & North East England,South Yorkshire,8,0.0,0.0,29.0,6.0,5.0
+6. Yorkshire & the Humber & North East England,South Yorkshire,9,0.0,0.0,29.0,6.0,5.0
+6. Yorkshire & the Humber & North East England,South Yorkshire,10,0.0,0.0,29.0,6.0,5.0
+6. Yorkshire & the Humber & North East England,South Yorkshire,11,0.0,0.0,29.0,6.0,5.0
+6. Yorkshire & the Humber & North East England,South Yorkshire,12,0.0,0.0,29.0,6.0,5.0
+6. Yorkshire & the Humber & North East England,South Yorkshire,13,6.0,0.0,29.0,6.0,5.0
+6. Yorkshire & the Humber & North East England,South Yorkshire,14,4.0,0.0,29.0,6.0,5.0
+6. Yorkshire & the Humber & North East England,South Yorkshire,15,1.0,0.0,29.0,6.0,5.0
+6. Yorkshire & the Humber & North East England,West Yorkshire,1,0.0,0.0,37.0,4.0,13.0
+6. Yorkshire & the Humber & North East England,West Yorkshire,2,0.0,0.0,37.0,4.0,13.0
+6. Yorkshire & the Humber & North East England,West Yorkshire,3,0.0,0.0,37.0,4.0,13.0
+6. Yorkshire & the Humber & North East England,West Yorkshire,4,0.0,0.0,37.0,4.0,13.0
+6. Yorkshire & the Humber & North East England,West Yorkshire,5,0.0,0.0,37.0,4.0,13.0
+6. Yorkshire & the Humber & North East England,West Yorkshire,6,3.0,0.0,37.0,4.0,13.0
+6. Yorkshire & the Humber & North East England,West Yorkshire,7,15.0,0.0,37.0,4.0,13.0
+6. Yorkshire & the Humber & North East England,West Yorkshire,8,15.0,0.0,37.0,4.0,13.0
+6. Yorkshire & the Humber & North East England,West Yorkshire,9,4.0,0.0,37.0,4.0,13.0
+6. Yorkshire & the Humber & North East England,West Yorkshire,10,0.0,0.0,37.0,4.0,13.0
+6. Yorkshire & the Humber & North East England,West Yorkshire,11,0.0,0.0,37.0,4.0,13.0
+6. Yorkshire & the Humber & North East England,West Yorkshire,12,0.0,0.0,37.0,4.0,13.0
+6. Yorkshire & the Humber & North East England,West Yorkshire,13,4.0,0.0,37.0,4.0,13.0
+6. Yorkshire & the Humber & North East England,West Yorkshire,14,0.0,0.0,37.0,4.0,13.0
+6. Yorkshire & the Humber & North East England,West Yorkshire,15,11.0,0.0,37.0,4.0,13.0
+6. Yorkshire & the Humber & North East England,East Riding of Yorkshire,1,0.0,0.0,17.0,0.0,2.0
+6. Yorkshire & the Humber & North East England,East Riding of Yorkshire,2,0.0,0.0,17.0,0.0,2.0
+6. Yorkshire & the Humber & North East England,East Riding of Yorkshire,3,0.0,0.0,17.0,0.0,2.0
+6. Yorkshire & the Humber & North East England,East Riding of Yorkshire,4,0.0,0.0,17.0,0.0,2.0
+6. Yorkshire & the Humber & North East England,East Riding of Yorkshire,5,0.0,0.0,17.0,0.0,2.0
+6. Yorkshire & the Humber & North East England,East Riding of Yorkshire,6,0.0,0.0,17.0,0.0,2.0
+6. Yorkshire & the Humber & North East England,East Riding of Yorkshire,7,0.0,0.0,17.0,0.0,2.0
+6. Yorkshire & the Humber & North East England,East Riding of Yorkshire,8,0.0,0.0,17.0,0.0,2.0
+6. Yorkshire & the Humber & North East England,East Riding of Yorkshire,9,8.0,0.0,17.0,0.0,2.0
+6. Yorkshire & the Humber & North East England,East Riding of Yorkshire,10,9.0,0.0,17.0,0.0,2.0
+6. Yorkshire & the Humber & North East England,East Riding of Yorkshire,11,0.0,0.0,17.0,0.0,2.0
+6. Yorkshire & the Humber & North East England,East Riding of Yorkshire,12,0.0,0.0,17.0,0.0,2.0
+6. Yorkshire & the Humber & North East England,East Riding of Yorkshire,13,0.0,0.0,17.0,0.0,2.0
+6. Yorkshire & the Humber & North East England,East Riding of Yorkshire,14,2.0,0.0,17.0,0.0,2.0
+6. Yorkshire & the Humber & North East England,East Riding of Yorkshire,15,0.0,0.0,17.0,0.0,2.0
+6. Yorkshire & the Humber & North East England,Northumberland,1,0.0,0.0,1.0,0.0,0.0
+6. Yorkshire & the Humber & North East England,Northumberland,2,0.0,0.0,1.0,0.0,0.0
+6. Yorkshire & the Humber & North East England,Northumberland,3,0.0,0.0,1.0,0.0,0.0
+6. Yorkshire & the Humber & North East England,Northumberland,4,0.0,0.0,1.0,0.0,0.0
+6. Yorkshire & the Humber & North East England,Northumberland,5,0.0,0.0,1.0,0.0,0.0
+6. Yorkshire & the Humber & North East England,Northumberland,6,0.0,0.0,1.0,0.0,0.0
+6. Yorkshire & the Humber & North East England,Northumberland,7,0.0,0.0,1.0,0.0,0.0
+6. Yorkshire & the Humber & North East England,Northumberland,8,0.0,0.0,1.0,0.0,0.0
+6. Yorkshire & the Humber & North East England,Northumberland,9,0.0,0.0,1.0,0.0,0.0
+6. Yorkshire & the Humber & North East England,Northumberland,10,1.0,0.0,1.0,0.0,0.0
+6. Yorkshire & the Humber & North East England,Northumberland,11,0.0,0.0,1.0,0.0,0.0
+6. Yorkshire & the Humber & North East England,Northumberland,12,0.0,0.0,1.0,0.0,0.0
+6. Yorkshire & the Humber & North East England,Northumberland,13,0.0,0.0,1.0,0.0,0.0
+6. Yorkshire & the Humber & North East England,Northumberland,14,0.0,0.0,1.0,0.0,0.0
+6. Yorkshire & the Humber & North East England,Northumberland,15,0.0,0.0,1.0,0.0,0.0
+6. Yorkshire & the Humber & North East England,Tyne and Wear,1,0.0,0.0,21.0,0.0,5.0
+6. Yorkshire & the Humber & North East England,Tyne and Wear,2,0.0,0.0,21.0,0.0,5.0
+6. Yorkshire & the Humber & North East England,Tyne and Wear,3,0.0,0.0,21.0,0.0,5.0
+6. Yorkshire & the Humber & North East England,Tyne and Wear,4,0.0,0.0,21.0,0.0,5.0
+6. Yorkshire & the Humber & North East England,Tyne and Wear,5,0.0,0.0,21.0,0.0,5.0
+6. Yorkshire & the Humber & North East England,Tyne and Wear,6,0.0,0.0,21.0,0.0,5.0
+6. Yorkshire & the Humber & North East England,Tyne and Wear,7,0.0,0.0,21.0,0.0,5.0
+6. Yorkshire & the Humber & North East England,Tyne and Wear,8,0.0,0.0,21.0,0.0,5.0
+6. Yorkshire & the Humber & North East England,Tyne and Wear,9,0.0,0.0,21.0,0.0,5.0
+6. Yorkshire & the Humber & North East England,Tyne and Wear,10,3.0,0.0,21.0,0.0,5.0
+6. Yorkshire & the Humber & North East England,Tyne and Wear,11,18.0,0.0,21.0,0.0,5.0
+6. Yorkshire & the Humber & North East England,Tyne and Wear,12,0.0,0.0,21.0,0.0,5.0
+6. Yorkshire & the Humber & North East England,Tyne and Wear,13,0.0,0.0,21.0,0.0,5.0
+6. Yorkshire & the Humber & North East England,Tyne and Wear,14,3.0,0.0,21.0,0.0,5.0
+6. Yorkshire & the Humber & North East England,Tyne and Wear,15,2.0,0.0,21.0,0.0,5.0
+6. Yorkshire & the Humber & North East England,Durham & Cleveland,1,0.0,0.0,14.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,Durham & Cleveland,2,0.0,0.0,14.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,Durham & Cleveland,3,0.0,0.0,14.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,Durham & Cleveland,4,0.0,0.0,14.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,Durham & Cleveland,5,0.0,0.0,14.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,Durham & Cleveland,6,0.0,0.0,14.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,Durham & Cleveland,7,0.0,0.0,14.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,Durham & Cleveland,8,0.0,0.0,14.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,Durham & Cleveland,9,0.0,0.0,14.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,Durham & Cleveland,10,0.0,0.0,14.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,Durham & Cleveland,11,0.0,0.0,14.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,Durham & Cleveland,12,14.0,0.0,14.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,Durham & Cleveland,13,0.0,0.0,14.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,Durham & Cleveland,14,3.0,0.0,14.0,0.0,3.0
+6. Yorkshire & the Humber & North East England,Durham & Cleveland,15,0.0,0.0,14.0,0.0,3.0
+7. Central England (Midlands),Nottinghamshire,1,0.0,0.0,21.0,1.0,1.0
+7. Central England (Midlands),Nottinghamshire,2,0.0,0.0,21.0,1.0,1.0
+7. Central England (Midlands),Nottinghamshire,3,0.0,0.0,21.0,1.0,1.0
+7. Central England (Midlands),Nottinghamshire,4,15.0,0.0,21.0,1.0,1.0
+7. Central England (Midlands),Nottinghamshire,5,6.0,0.0,21.0,1.0,1.0
+7. Central England (Midlands),Nottinghamshire,6,0.0,0.0,21.0,1.0,1.0
+7. Central England (Midlands),Nottinghamshire,7,0.0,0.0,21.0,1.0,1.0
+7. Central England (Midlands),Nottinghamshire,8,0.0,0.0,21.0,1.0,1.0
+7. Central England (Midlands),Nottinghamshire,9,0.0,0.0,21.0,1.0,1.0
+7. Central England (Midlands),Nottinghamshire,10,0.0,0.0,21.0,1.0,1.0
+7. Central England (Midlands),Nottinghamshire,11,0.0,0.0,21.0,1.0,1.0
+7. Central England (Midlands),Nottinghamshire,12,0.0,0.0,21.0,1.0,1.0
+7. Central England (Midlands),Nottinghamshire,13,1.0,0.0,21.0,1.0,1.0
+7. Central England (Midlands),Nottinghamshire,14,0.0,0.0,21.0,1.0,1.0
+7. Central England (Midlands),Nottinghamshire,15,0.0,0.0,21.0,1.0,1.0
+7. Central England (Midlands),Derbyshire,1,0.0,0.0,13.0,1.0,5.0
+7. Central England (Midlands),Derbyshire,2,0.0,0.0,13.0,1.0,5.0
+7. Central England (Midlands),Derbyshire,3,0.0,0.0,13.0,1.0,5.0
+7. Central England (Midlands),Derbyshire,4,0.0,0.0,13.0,1.0,5.0
+7. Central England (Midlands),Derbyshire,5,9.0,0.0,13.0,1.0,5.0
+7. Central England (Midlands),Derbyshire,6,4.0,0.0,13.0,1.0,5.0
+7. Central England (Midlands),Derbyshire,7,0.0,0.0,13.0,1.0,5.0
+7. Central England (Midlands),Derbyshire,8,0.0,0.0,13.0,1.0,5.0
+7. Central England (Midlands),Derbyshire,9,0.0,0.0,13.0,1.0,5.0
+7. Central England (Midlands),Derbyshire,10,0.0,0.0,13.0,1.0,5.0
+7. Central England (Midlands),Derbyshire,11,0.0,0.0,13.0,1.0,5.0
+7. Central England (Midlands),Derbyshire,12,0.0,0.0,13.0,1.0,5.0
+7. Central England (Midlands),Derbyshire,13,1.0,0.0,13.0,1.0,5.0
+7. Central England (Midlands),Derbyshire,14,5.0,0.0,13.0,1.0,5.0
+7. Central England (Midlands),Derbyshire,15,0.0,0.0,13.0,1.0,5.0
+7. Central England (Midlands),Northamptonshire,1,0.0,0.0,7.0,0.0,8.0
+7. Central England (Midlands),Northamptonshire,2,0.0,0.0,7.0,0.0,8.0
+7. Central England (Midlands),Northamptonshire,3,0.0,0.0,7.0,0.0,8.0
+7. Central England (Midlands),Northamptonshire,4,0.0,0.0,7.0,0.0,8.0
+7. Central England (Midlands),Northamptonshire,5,0.0,0.0,7.0,0.0,8.0
+7. Central England (Midlands),Northamptonshire,6,7.0,0.0,7.0,0.0,8.0
+7. Central England (Midlands),Northamptonshire,7,0.0,0.0,7.0,0.0,8.0
+7. Central England (Midlands),Northamptonshire,8,0.0,0.0,7.0,0.0,8.0
+7. Central England (Midlands),Northamptonshire,9,0.0,0.0,7.0,0.0,8.0
+7. Central England (Midlands),Northamptonshire,10,0.0,0.0,7.0,0.0,8.0
+7. Central England (Midlands),Northamptonshire,11,0.0,0.0,7.0,0.0,8.0
+7. Central England (Midlands),Northamptonshire,12,0.0,0.0,7.0,0.0,8.0
+7. Central England (Midlands),Northamptonshire,13,0.0,0.0,7.0,0.0,8.0
+7. Central England (Midlands),Northamptonshire,14,8.0,0.0,7.0,0.0,8.0
+7. Central England (Midlands),Northamptonshire,15,0.0,0.0,7.0,0.0,8.0
+7. Central England (Midlands),Oxfordshire,1,0.0,0.0,12.0,4.0,4.0
+7. Central England (Midlands),Oxfordshire,2,0.0,0.0,12.0,4.0,4.0
+7. Central England (Midlands),Oxfordshire,3,0.0,0.0,12.0,4.0,4.0
+7. Central England (Midlands),Oxfordshire,4,0.0,0.0,12.0,4.0,4.0
+7. Central England (Midlands),Oxfordshire,5,0.0,0.0,12.0,4.0,4.0
+7. Central England (Midlands),Oxfordshire,6,3.0,0.0,12.0,4.0,4.0
+7. Central England (Midlands),Oxfordshire,7,9.0,0.0,12.0,4.0,4.0
+7. Central England (Midlands),Oxfordshire,8,0.0,0.0,12.0,4.0,4.0
+7. Central England (Midlands),Oxfordshire,9,0.0,0.0,12.0,4.0,4.0
+7. Central England (Midlands),Oxfordshire,10,0.0,0.0,12.0,4.0,4.0
+7. Central England (Midlands),Oxfordshire,11,0.0,0.0,12.0,4.0,4.0
+7. Central England (Midlands),Oxfordshire,12,0.0,0.0,12.0,4.0,4.0
+7. Central England (Midlands),Oxfordshire,13,4.0,0.0,12.0,4.0,4.0
+7. Central England (Midlands),Oxfordshire,14,4.0,0.0,12.0,4.0,4.0
+7. Central England (Midlands),Oxfordshire,15,0.0,0.0,12.0,4.0,4.0
+7. Central England (Midlands),Leicestershire,1,0.0,0.0,9.0,4.0,1.0
+7. Central England (Midlands),Leicestershire,2,0.0,0.0,9.0,4.0,1.0
+7. Central England (Midlands),Leicestershire,3,0.0,0.0,9.0,4.0,1.0
+7. Central England (Midlands),Leicestershire,4,0.0,0.0,9.0,4.0,1.0
+7. Central England (Midlands),Leicestershire,5,0.0,0.0,9.0,4.0,1.0
+7. Central England (Midlands),Leicestershire,6,0.0,0.0,9.0,4.0,1.0
+7. Central England (Midlands),Leicestershire,7,6.0,0.0,9.0,4.0,1.0
+7. Central England (Midlands),Leicestershire,8,3.0,0.0,9.0,4.0,1.0
+7. Central England (Midlands),Leicestershire,9,0.0,0.0,9.0,4.0,1.0
+7. Central England (Midlands),Leicestershire,10,0.0,0.0,9.0,4.0,1.0
+7. Central England (Midlands),Leicestershire,11,0.0,0.0,9.0,4.0,1.0
+7. Central England (Midlands),Leicestershire,12,0.0,0.0,9.0,4.0,1.0
+7. Central England (Midlands),Leicestershire,13,4.0,0.0,9.0,4.0,1.0
+7. Central England (Midlands),Leicestershire,14,1.0,0.0,9.0,4.0,1.0
+7. Central England (Midlands),Leicestershire,15,0.0,0.0,9.0,4.0,1.0
+7. Central England (Midlands),Lincolnshire,1,0.0,0.0,12.0,0.0,1.0
+7. Central England (Midlands),Lincolnshire,2,0.0,0.0,12.0,0.0,1.0
+7. Central England (Midlands),Lincolnshire,3,0.0,0.0,12.0,0.0,1.0
+7. Central England (Midlands),Lincolnshire,4,0.0,0.0,12.0,0.0,1.0
+7. Central England (Midlands),Lincolnshire,5,0.0,0.0,12.0,0.0,1.0
+7. Central England (Midlands),Lincolnshire,6,0.0,0.0,12.0,0.0,1.0
+7. Central England (Midlands),Lincolnshire,7,0.0,0.0,12.0,0.0,1.0
+7. Central England (Midlands),Lincolnshire,8,12.0,0.0,12.0,0.0,1.0
+7. Central England (Midlands),Lincolnshire,9,0.0,0.0,12.0,0.0,1.0
+7. Central England (Midlands),Lincolnshire,10,0.0,0.0,12.0,0.0,1.0
+7. Central England (Midlands),Lincolnshire,11,0.0,0.0,12.0,0.0,1.0
+7. Central England (Midlands),Lincolnshire,12,0.0,0.0,12.0,0.0,1.0
+7. Central England (Midlands),Lincolnshire,13,0.0,0.0,12.0,0.0,1.0
+7. Central England (Midlands),Lincolnshire,14,2.0,0.0,12.0,0.0,1.0
+7. Central England (Midlands),Lincolnshire,15,0.0,0.0,12.0,0.0,1.0
+7. Central England (Midlands),Warwickshire,1,0.0,0.0,7.0,9.0,2.0
+7. Central England (Midlands),Warwickshire,2,0.0,0.0,7.0,9.0,2.0
+7. Central England (Midlands),Warwickshire,3,0.0,0.0,7.0,9.0,2.0
+7. Central England (Midlands),Warwickshire,4,0.0,0.0,7.0,9.0,2.0
+7. Central England (Midlands),Warwickshire,5,0.0,0.0,7.0,9.0,2.0
+7. Central England (Midlands),Warwickshire,6,0.0,0.0,7.0,9.0,2.0
+7. Central England (Midlands),Warwickshire,7,0.0,0.0,7.0,9.0,2.0
+7. Central England (Midlands),Warwickshire,8,0.0,0.0,7.0,9.0,2.0
+7. Central England (Midlands),Warwickshire,9,7.0,0.0,7.0,9.0,2.0
+7. Central England (Midlands),Warwickshire,10,0.0,0.0,7.0,9.0,2.0
+7. Central England (Midlands),Warwickshire,11,0.0,0.0,7.0,9.0,2.0
+7. Central England (Midlands),Warwickshire,12,0.0,0.0,7.0,9.0,2.0
+7. Central England (Midlands),Warwickshire,13,9.0,0.0,7.0,9.0,2.0
+7. Central England (Midlands),Warwickshire,14,2.0,0.0,7.0,9.0,2.0
+7. Central England (Midlands),Warwickshire,15,0.0,0.0,7.0,9.0,2.0
+7. Central England (Midlands),West Midlands,1,0.0,0.0,60.0,3.0,5.0
+7. Central England (Midlands),West Midlands,2,0.0,0.0,60.0,3.0,5.0
+7. Central England (Midlands),West Midlands,3,0.0,0.0,60.0,3.0,5.0
+7. Central England (Midlands),West Midlands,4,0.0,0.0,60.0,3.0,5.0
+7. Central England (Midlands),West Midlands,5,0.0,0.0,60.0,3.0,5.0
+7. Central England (Midlands),West Midlands,6,0.0,0.0,60.0,3.0,5.0
+7. Central England (Midlands),West Midlands,7,0.0,0.0,60.0,3.0,5.0
+7. Central England (Midlands),West Midlands,8,0.0,0.0,60.0,3.0,5.0
+7. Central England (Midlands),West Midlands,9,8.0,0.0,60.0,3.0,5.0
+7. Central England (Midlands),West Midlands,10,15.0,0.0,60.0,3.0,5.0
+7. Central England (Midlands),West Midlands,11,30.0,0.0,60.0,3.0,5.0
+7. Central England (Midlands),West Midlands,12,7.0,0.0,60.0,3.0,5.0
+7. Central England (Midlands),West Midlands,13,3.0,0.0,60.0,3.0,5.0
+7. Central England (Midlands),West Midlands,14,1.0,0.0,60.0,3.0,5.0
+7. Central England (Midlands),West Midlands,15,4.0,0.0,60.0,3.0,5.0
+7. Central England (Midlands),Shropshire,1,0.0,0.0,5.0,1.0,5.0
+7. Central England (Midlands),Shropshire,2,0.0,0.0,5.0,1.0,5.0
+7. Central England (Midlands),Shropshire,3,0.0,0.0,5.0,1.0,5.0
+7. Central England (Midlands),Shropshire,4,0.0,0.0,5.0,1.0,5.0
+7. Central England (Midlands),Shropshire,5,0.0,0.0,5.0,1.0,5.0
+7. Central England (Midlands),Shropshire,6,0.0,0.0,5.0,1.0,5.0
+7. Central England (Midlands),Shropshire,7,0.0,0.0,5.0,1.0,5.0
+7. Central England (Midlands),Shropshire,8,0.0,0.0,5.0,1.0,5.0
+7. Central England (Midlands),Shropshire,9,0.0,0.0,5.0,1.0,5.0
+7. Central England (Midlands),Shropshire,10,0.0,0.0,5.0,1.0,5.0
+7. Central England (Midlands),Shropshire,11,0.0,0.0,5.0,1.0,5.0
+7. Central England (Midlands),Shropshire,12,5.0,0.0,5.0,1.0,5.0
+7. Central England (Midlands),Shropshire,13,1.0,0.0,5.0,1.0,5.0
+7. Central England (Midlands),Shropshire,14,5.0,0.0,5.0,1.0,5.0
+7. Central England (Midlands),Shropshire,15,0.0,0.0,5.0,1.0,5.0
+7. Central England (Midlands),Staffordshire,1,0.0,0.0,11.0,5.0,3.0
+7. Central England (Midlands),Staffordshire,2,0.0,0.0,11.0,5.0,3.0
+7. Central England (Midlands),Staffordshire,3,0.0,0.0,11.0,5.0,3.0
+7. Central England (Midlands),Staffordshire,4,0.0,0.0,11.0,5.0,3.0
+7. Central England (Midlands),Staffordshire,5,0.0,0.0,11.0,5.0,3.0
+7. Central England (Midlands),Staffordshire,6,0.0,0.0,11.0,5.0,3.0
+7. Central England (Midlands),Staffordshire,7,0.0,0.0,11.0,5.0,3.0
+7. Central England (Midlands),Staffordshire,8,0.0,0.0,11.0,5.0,3.0
+7. Central England (Midlands),Staffordshire,9,0.0,0.0,11.0,5.0,3.0
+7. Central England (Midlands),Staffordshire,10,0.0,0.0,11.0,5.0,3.0
+7. Central England (Midlands),Staffordshire,11,0.0,0.0,11.0,5.0,3.0
+7. Central England (Midlands),Staffordshire,12,11.0,0.0,11.0,5.0,3.0
+7. Central England (Midlands),Staffordshire,13,5.0,0.0,11.0,5.0,3.0
+7. Central England (Midlands),Staffordshire,14,3.0,0.0,11.0,5.0,3.0
+7. Central England (Midlands),Staffordshire,15,0.0,0.0,11.0,5.0,3.0
+8. East of England,Cambridgeshire,1,0.0,0.0,15.0,1.0,4.0
+8. East of England,Cambridgeshire,2,0.0,0.0,15.0,1.0,4.0
+8. East of England,Cambridgeshire,3,0.0,0.0,15.0,1.0,4.0
+8. East of England,Cambridgeshire,4,0.0,0.0,15.0,1.0,4.0
+8. East of England,Cambridgeshire,5,0.0,0.0,15.0,1.0,4.0
+8. East of England,Cambridgeshire,6,13.0,0.0,15.0,1.0,4.0
+8. East of England,Cambridgeshire,7,2.0,0.0,15.0,1.0,4.0
+8. East of England,Cambridgeshire,8,0.0,0.0,15.0,1.0,4.0
+8. East of England,Cambridgeshire,9,0.0,0.0,15.0,1.0,4.0
+8. East of England,Cambridgeshire,10,0.0,0.0,15.0,1.0,4.0
+8. East of England,Cambridgeshire,11,0.0,0.0,15.0,1.0,4.0
+8. East of England,Cambridgeshire,12,0.0,0.0,15.0,1.0,4.0
+8. East of England,Cambridgeshire,13,1.0,0.0,15.0,1.0,4.0
+8. East of England,Cambridgeshire,14,4.0,0.0,15.0,1.0,4.0
+8. East of England,Cambridgeshire,15,0.0,0.0,15.0,1.0,4.0
+8. East of England,Essex,1,0.0,0.0,22.0,2.0,3.0
+8. East of England,Essex,2,0.0,0.0,22.0,2.0,3.0
+8. East of England,Essex,3,0.0,0.0,22.0,2.0,3.0
+8. East of England,Essex,4,0.0,0.0,22.0,2.0,3.0
+8. East of England,Essex,5,0.0,0.0,22.0,2.0,3.0
+8. East of England,Essex,6,0.0,0.0,22.0,2.0,3.0
+8. East of England,Essex,7,13.0,0.0,22.0,2.0,3.0
+8. East of England,Essex,8,9.0,0.0,22.0,2.0,3.0
+8. East of England,Essex,9,0.0,0.0,22.0,2.0,3.0
+8. East of England,Essex,10,0.0,0.0,22.0,2.0,3.0
+8. East of England,Essex,11,0.0,0.0,22.0,2.0,3.0
+8. East of England,Essex,12,0.0,0.0,22.0,2.0,3.0
+8. East of England,Essex,13,2.0,0.0,22.0,2.0,3.0
+8. East of England,Essex,14,3.0,0.0,22.0,2.0,3.0
+8. East of England,Essex,15,0.0,0.0,22.0,2.0,3.0
+8. East of England,Hertfordshire,1,0.0,0.0,16.0,1.0,1.0
+8. East of England,Hertfordshire,2,0.0,0.0,16.0,1.0,1.0
+8. East of England,Hertfordshire,3,0.0,0.0,16.0,1.0,1.0
+8. East of England,Hertfordshire,4,0.0,0.0,16.0,1.0,1.0
+8. East of England,Hertfordshire,5,0.0,0.0,16.0,1.0,1.0
+8. East of England,Hertfordshire,6,0.0,0.0,16.0,1.0,1.0
+8. East of England,Hertfordshire,7,0.0,0.0,16.0,1.0,1.0
+8. East of England,Hertfordshire,8,6.0,0.0,16.0,1.0,1.0
+8. East of England,Hertfordshire,9,10.0,0.0,16.0,1.0,1.0
+8. East of England,Hertfordshire,10,0.0,0.0,16.0,1.0,1.0
+8. East of England,Hertfordshire,11,0.0,0.0,16.0,1.0,1.0
+8. East of England,Hertfordshire,12,0.0,0.0,16.0,1.0,1.0
+8. East of England,Hertfordshire,13,1.0,0.0,16.0,1.0,1.0
+8. East of England,Hertfordshire,14,1.0,0.0,16.0,1.0,1.0
+8. East of England,Hertfordshire,15,0.0,0.0,16.0,1.0,1.0
+8. East of England,Norfolk,1,0.0,0.0,21.0,0.0,7.0
+8. East of England,Norfolk,2,0.0,0.0,21.0,0.0,7.0
+8. East of England,Norfolk,3,0.0,0.0,21.0,0.0,7.0
+8. East of England,Norfolk,4,0.0,0.0,21.0,0.0,7.0
+8. East of England,Norfolk,5,0.0,0.0,21.0,0.0,7.0
+8. East of England,Norfolk,6,0.0,0.0,21.0,0.0,7.0
+8. East of England,Norfolk,7,0.0,0.0,21.0,0.0,7.0
+8. East of England,Norfolk,8,0.0,0.0,21.0,0.0,7.0
+8. East of England,Norfolk,9,7.0,0.0,21.0,0.0,7.0
+8. East of England,Norfolk,10,14.0,0.0,21.0,0.0,7.0
+8. East of England,Norfolk,11,0.0,0.0,21.0,0.0,7.0
+8. East of England,Norfolk,12,0.0,0.0,21.0,0.0,7.0
+8. East of England,Norfolk,13,0.0,0.0,21.0,0.0,7.0
+8. East of England,Norfolk,14,6.0,0.0,21.0,0.0,7.0
+8. East of England,Norfolk,15,0.0,0.0,21.0,0.0,7.0
+8. East of England,Suffolk,1,0.0,0.0,9.0,0.0,3.0
+8. East of England,Suffolk,2,0.0,0.0,9.0,0.0,3.0
+8. East of England,Suffolk,3,0.0,0.0,9.0,0.0,3.0
+8. East of England,Suffolk,4,0.0,0.0,9.0,0.0,3.0
+8. East of England,Suffolk,5,0.0,0.0,9.0,0.0,3.0
+8. East of England,Suffolk,6,0.0,0.0,9.0,0.0,3.0
+8. East of England,Suffolk,7,0.0,0.0,9.0,0.0,3.0
+8. East of England,Suffolk,8,0.0,0.0,9.0,0.0,3.0
+8. East of England,Suffolk,9,0.0,0.0,9.0,0.0,3.0
+8. East of England,Suffolk,10,0.0,0.0,9.0,0.0,3.0
+8. East of England,Suffolk,11,9.0,0.0,9.0,0.0,3.0
+8. East of England,Suffolk,12,0.0,0.0,9.0,0.0,3.0
+8. East of England,Suffolk,13,0.0,0.0,9.0,0.0,3.0
+8. East of England,Suffolk,14,4.0,0.0,9.0,0.0,3.0
+8. East of England,Suffolk,15,0.0,0.0,9.0,0.0,3.0
+8. East of England,Bedfordshire,1,0.0,0.0,18.0,0.0,0.0
+8. East of England,Bedfordshire,2,0.0,0.0,18.0,0.0,0.0
+8. East of England,Bedfordshire,3,0.0,0.0,18.0,0.0,0.0
+8. East of England,Bedfordshire,4,0.0,0.0,18.0,0.0,0.0
+8. East of England,Bedfordshire,5,0.0,0.0,18.0,0.0,0.0
+8. East of England,Bedfordshire,6,0.0,0.0,18.0,0.0,0.0
+8. East of England,Bedfordshire,7,0.0,0.0,18.0,0.0,0.0
+8. East of England,Bedfordshire,8,0.0,0.0,18.0,0.0,0.0
+8. East of England,Bedfordshire,9,0.0,0.0,18.0,0.0,0.0
+8. East of England,Bedfordshire,10,0.0,0.0,18.0,0.0,0.0
+8. East of England,Bedfordshire,11,6.0,0.0,18.0,0.0,0.0
+8. East of England,Bedfordshire,12,12.0,0.0,18.0,0.0,0.0
+8. East of England,Bedfordshire,13,0.0,0.0,18.0,0.0,0.0
+8. East of England,Bedfordshire,14,0.0,0.0,18.0,0.0,0.0
+8. East of England,Bedfordshire,15,0.0,0.0,18.0,0.0,0.0
+9. Scotland - Central Belt,Ayrshire,1,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Ayrshire,2,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Ayrshire,3,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Ayrshire,4,3.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Ayrshire,5,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Ayrshire,6,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Ayrshire,7,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Ayrshire,8,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Ayrshire,9,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Ayrshire,10,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Ayrshire,11,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Ayrshire,12,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Ayrshire,13,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Ayrshire,14,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Ayrshire,15,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,City of Edinburgh ,1,0.0,0.0,26.0,0.0,5.0
+9. Scotland - Central Belt,City of Edinburgh ,2,0.0,0.0,26.0,0.0,5.0
+9. Scotland - Central Belt,City of Edinburgh ,3,0.0,0.0,26.0,0.0,5.0
+9. Scotland - Central Belt,City of Edinburgh ,4,12.0,0.0,26.0,0.0,5.0
+9. Scotland - Central Belt,City of Edinburgh ,5,14.0,0.0,26.0,0.0,5.0
+9. Scotland - Central Belt,City of Edinburgh ,6,0.0,0.0,26.0,0.0,5.0
+9. Scotland - Central Belt,City of Edinburgh ,7,0.0,0.0,26.0,0.0,5.0
+9. Scotland - Central Belt,City of Edinburgh ,8,0.0,0.0,26.0,0.0,5.0
+9. Scotland - Central Belt,City of Edinburgh ,9,0.0,0.0,26.0,0.0,5.0
+9. Scotland - Central Belt,City of Edinburgh ,10,0.0,0.0,26.0,0.0,5.0
+9. Scotland - Central Belt,City of Edinburgh ,11,0.0,0.0,26.0,0.0,5.0
+9. Scotland - Central Belt,City of Edinburgh ,12,0.0,0.0,26.0,0.0,5.0
+9. Scotland - Central Belt,City of Edinburgh ,13,0.0,0.0,26.0,0.0,5.0
+9. Scotland - Central Belt,City of Edinburgh ,14,5.0,0.0,26.0,0.0,5.0
+9. Scotland - Central Belt,City of Edinburgh ,15,0.0,0.0,26.0,0.0,5.0
+9. Scotland - Central Belt,Berwickshire,1,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,Berwickshire,2,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,Berwickshire,3,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,Berwickshire,4,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,Berwickshire,5,1.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,Berwickshire,6,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,Berwickshire,7,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,Berwickshire,8,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,Berwickshire,9,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,Berwickshire,10,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,Berwickshire,11,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,Berwickshire,12,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,Berwickshire,13,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,Berwickshire,14,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,Berwickshire,15,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,West Lothian,1,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,West Lothian,2,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,West Lothian,3,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,West Lothian,4,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,West Lothian,5,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,West Lothian,6,1.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,West Lothian,7,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,West Lothian,8,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,West Lothian,9,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,West Lothian,10,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,West Lothian,11,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,West Lothian,12,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,West Lothian,13,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,West Lothian,14,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,West Lothian,15,0.0,0.0,1.0,0.0,0.0
+9. Scotland - Central Belt,Fife,1,0.0,0.0,6.0,0.0,2.0
+9. Scotland - Central Belt,Fife,2,0.0,0.0,6.0,0.0,2.0
+9. Scotland - Central Belt,Fife,3,0.0,0.0,6.0,0.0,2.0
+9. Scotland - Central Belt,Fife,4,0.0,0.0,6.0,0.0,2.0
+9. Scotland - Central Belt,Fife,5,0.0,0.0,6.0,0.0,2.0
+9. Scotland - Central Belt,Fife,6,6.0,0.0,6.0,0.0,2.0
+9. Scotland - Central Belt,Fife,7,0.0,0.0,6.0,0.0,2.0
+9. Scotland - Central Belt,Fife,8,0.0,0.0,6.0,0.0,2.0
+9. Scotland - Central Belt,Fife,9,0.0,0.0,6.0,0.0,2.0
+9. Scotland - Central Belt,Fife,10,0.0,0.0,6.0,0.0,2.0
+9. Scotland - Central Belt,Fife,11,0.0,0.0,6.0,0.0,2.0
+9. Scotland - Central Belt,Fife,12,0.0,0.0,6.0,0.0,2.0
+9. Scotland - Central Belt,Fife,13,0.0,0.0,6.0,0.0,2.0
+9. Scotland - Central Belt,Fife,14,2.0,0.0,6.0,0.0,2.0
+9. Scotland - Central Belt,Fife,15,0.0,0.0,6.0,0.0,2.0
+9. Scotland - Central Belt,Perth & Kinross,1,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Perth & Kinross,2,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Perth & Kinross,3,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Perth & Kinross,4,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Perth & Kinross,5,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Perth & Kinross,6,3.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Perth & Kinross,7,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Perth & Kinross,8,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Perth & Kinross,9,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Perth & Kinross,10,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Perth & Kinross,11,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Perth & Kinross,12,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Perth & Kinross,13,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Perth & Kinross,14,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Perth & Kinross,15,0.0,0.0,3.0,0.0,0.0
+9. Scotland - Central Belt,Falkirk,1,0.0,0.0,5.0,0.0,0.0
+9. Scotland - Central Belt,Falkirk,2,0.0,0.0,5.0,0.0,0.0
+9. Scotland - Central Belt,Falkirk,3,0.0,0.0,5.0,0.0,0.0
+9. Scotland - Central Belt,Falkirk,4,0.0,0.0,5.0,0.0,0.0
+9. Scotland - Central Belt,Falkirk,5,0.0,0.0,5.0,0.0,0.0
+9. Scotland - Central Belt,Falkirk,6,5.0,0.0,5.0,0.0,0.0
+9. Scotland - Central Belt,Falkirk,7,0.0,0.0,5.0,0.0,0.0
+9. Scotland - Central Belt,Falkirk,8,0.0,0.0,5.0,0.0,0.0
+9. Scotland - Central Belt,Falkirk,9,0.0,0.0,5.0,0.0,0.0
+9. Scotland - Central Belt,Falkirk,10,0.0,0.0,5.0,0.0,0.0
+9. Scotland - Central Belt,Falkirk,11,0.0,0.0,5.0,0.0,0.0
+9. Scotland - Central Belt,Falkirk,12,0.0,0.0,5.0,0.0,0.0
+9. Scotland - Central Belt,Falkirk,13,0.0,0.0,5.0,0.0,0.0
+9. Scotland - Central Belt,Falkirk,14,0.0,0.0,5.0,0.0,0.0
+9. Scotland - Central Belt,Falkirk,15,0.0,0.0,5.0,0.0,0.0
+9. Scotland - Central Belt,Renfrewshire,1,0.0,0.0,6.0,0.0,0.0
+9. Scotland - Central Belt,Renfrewshire,2,0.0,0.0,6.0,0.0,0.0
+9. Scotland - Central Belt,Renfrewshire,3,0.0,0.0,6.0,0.0,0.0
+9. Scotland - Central Belt,Renfrewshire,4,0.0,0.0,6.0,0.0,0.0
+9. Scotland - Central Belt,Renfrewshire,5,0.0,0.0,6.0,0.0,0.0
+9. Scotland - Central Belt,Renfrewshire,6,0.0,0.0,6.0,0.0,0.0
+9. Scotland - Central Belt,Renfrewshire,7,6.0,0.0,6.0,0.0,0.0
+9. Scotland - Central Belt,Renfrewshire,8,0.0,0.0,6.0,0.0,0.0
+9. Scotland - Central Belt,Renfrewshire,9,0.0,0.0,6.0,0.0,0.0
+9. Scotland - Central Belt,Renfrewshire,10,0.0,0.0,6.0,0.0,0.0
+9. Scotland - Central Belt,Renfrewshire,11,0.0,0.0,6.0,0.0,0.0
+9. Scotland - Central Belt,Renfrewshire,12,0.0,0.0,6.0,0.0,0.0
+9. Scotland - Central Belt,Renfrewshire,13,0.0,0.0,6.0,0.0,0.0
+9. Scotland - Central Belt,Renfrewshire,14,0.0,0.0,6.0,0.0,0.0
+9. Scotland - Central Belt,Renfrewshire,15,0.0,0.0,6.0,0.0,0.0
+9. Scotland - Central Belt,East Dunbartonshire (EG Sites),1,0.0,0.0,0.0,0.0,1.0
+9. Scotland - Central Belt,East Dunbartonshire (EG Sites),2,0.0,0.0,0.0,0.0,1.0
+9. Scotland - Central Belt,East Dunbartonshire (EG Sites),3,0.0,0.0,0.0,0.0,1.0
+9. Scotland - Central Belt,East Dunbartonshire (EG Sites),4,0.0,0.0,0.0,0.0,1.0
+9. Scotland - Central Belt,East Dunbartonshire (EG Sites),5,0.0,0.0,0.0,0.0,1.0
+9. Scotland - Central Belt,East Dunbartonshire (EG Sites),6,0.0,0.0,0.0,0.0,1.0
+9. Scotland - Central Belt,East Dunbartonshire (EG Sites),7,0.0,0.0,0.0,0.0,1.0
+9. Scotland - Central Belt,East Dunbartonshire (EG Sites),8,0.0,0.0,0.0,0.0,1.0
+9. Scotland - Central Belt,East Dunbartonshire (EG Sites),9,0.0,0.0,0.0,0.0,1.0
+9. Scotland - Central Belt,East Dunbartonshire (EG Sites),10,0.0,0.0,0.0,0.0,1.0
+9. Scotland - Central Belt,East Dunbartonshire (EG Sites),11,0.0,0.0,0.0,0.0,1.0
+9. Scotland - Central Belt,East Dunbartonshire (EG Sites),12,0.0,0.0,0.0,0.0,1.0
+9. Scotland - Central Belt,East Dunbartonshire (EG Sites),13,0.0,0.0,0.0,0.0,1.0
+9. Scotland - Central Belt,East Dunbartonshire (EG Sites),14,1.0,0.0,0.0,0.0,1.0
+9. Scotland - Central Belt,East Dunbartonshire (EG Sites),15,0.0,0.0,0.0,0.0,1.0
+9. Scotland - Central Belt,Glasgow,1,0.0,0.0,26.0,0.0,2.0
+9. Scotland - Central Belt,Glasgow,2,0.0,0.0,26.0,0.0,2.0
+9. Scotland - Central Belt,Glasgow,3,0.0,0.0,26.0,0.0,2.0
+9. Scotland - Central Belt,Glasgow,4,0.0,0.0,26.0,0.0,2.0
+9. Scotland - Central Belt,Glasgow,5,0.0,0.0,26.0,0.0,2.0
+9. Scotland - Central Belt,Glasgow,6,0.0,0.0,26.0,0.0,2.0
+9. Scotland - Central Belt,Glasgow,7,9.0,0.0,26.0,0.0,2.0
+9. Scotland - Central Belt,Glasgow,8,15.0,0.0,26.0,0.0,2.0
+9. Scotland - Central Belt,Glasgow,9,2.0,0.0,26.0,0.0,2.0
+9. Scotland - Central Belt,Glasgow,10,0.0,0.0,26.0,0.0,2.0
+9. Scotland - Central Belt,Glasgow,11,0.0,0.0,26.0,0.0,2.0
+9. Scotland - Central Belt,Glasgow,12,0.0,0.0,26.0,0.0,2.0
+9. Scotland - Central Belt,Glasgow,13,0.0,0.0,26.0,0.0,2.0
+9. Scotland - Central Belt,Glasgow,14,2.0,0.0,26.0,0.0,2.0
+9. Scotland - Central Belt,Glasgow,15,0.0,0.0,26.0,0.0,2.0
+9. Scotland - Central Belt,South Lanarkshire,1,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,South Lanarkshire,2,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,South Lanarkshire,3,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,South Lanarkshire,4,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,South Lanarkshire,5,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,South Lanarkshire,6,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,South Lanarkshire,7,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,South Lanarkshire,8,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,South Lanarkshire,9,2.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,South Lanarkshire,10,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,South Lanarkshire,11,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,South Lanarkshire,12,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,South Lanarkshire,13,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,South Lanarkshire,14,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,South Lanarkshire,15,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,North Lanarkshire,1,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,North Lanarkshire,2,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,North Lanarkshire,3,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,North Lanarkshire,4,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,North Lanarkshire,5,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,North Lanarkshire,6,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,North Lanarkshire,7,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,North Lanarkshire,8,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,North Lanarkshire,9,2.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,North Lanarkshire,10,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,North Lanarkshire,11,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,North Lanarkshire,12,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,North Lanarkshire,13,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,North Lanarkshire,14,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,North Lanarkshire,15,0.0,0.0,2.0,0.0,0.0
+9. Scotland - Central Belt,Lanarkshire,1,0.0,0.0,2.0,1.0,1.0
+9. Scotland - Central Belt,Lanarkshire,2,0.0,0.0,2.0,1.0,1.0
+9. Scotland - Central Belt,Lanarkshire,3,0.0,0.0,2.0,1.0,1.0
+9. Scotland - Central Belt,Lanarkshire,4,0.0,0.0,2.0,1.0,1.0
+9. Scotland - Central Belt,Lanarkshire,5,0.0,0.0,2.0,1.0,1.0
+9. Scotland - Central Belt,Lanarkshire,6,0.0,0.0,2.0,1.0,1.0
+9. Scotland - Central Belt,Lanarkshire,7,0.0,0.0,2.0,1.0,1.0
+9. Scotland - Central Belt,Lanarkshire,8,0.0,0.0,2.0,1.0,1.0
+9. Scotland - Central Belt,Lanarkshire,9,2.0,0.0,2.0,1.0,1.0
+9. Scotland - Central Belt,Lanarkshire,10,0.0,0.0,2.0,1.0,1.0
+9. Scotland - Central Belt,Lanarkshire,11,0.0,0.0,2.0,1.0,1.0
+9. Scotland - Central Belt,Lanarkshire,12,0.0,0.0,2.0,1.0,1.0
+9. Scotland - Central Belt,Lanarkshire,13,1.0,0.0,2.0,1.0,1.0
+9. Scotland - Central Belt,Lanarkshire,14,1.0,0.0,2.0,1.0,1.0
+9. Scotland - Central Belt,Lanarkshire,15,0.0,0.0,2.0,1.0,1.0
+9. Scotland - Central Belt,Scottish Borders,1,0.0,0.0,4.0,0.0,0.0
+9. Scotland - Central Belt,Scottish Borders,2,0.0,0.0,4.0,0.0,0.0
+9. Scotland - Central Belt,Scottish Borders,3,0.0,0.0,4.0,0.0,0.0
+9. Scotland - Central Belt,Scottish Borders,4,0.0,0.0,4.0,0.0,0.0
+9. Scotland - Central Belt,Scottish Borders,5,0.0,0.0,4.0,0.0,0.0
+9. Scotland - Central Belt,Scottish Borders,6,0.0,0.0,4.0,0.0,0.0
+9. Scotland - Central Belt,Scottish Borders,7,0.0,0.0,4.0,0.0,0.0
+9. Scotland - Central Belt,Scottish Borders,8,0.0,0.0,4.0,0.0,0.0
+9. Scotland - Central Belt,Scottish Borders,9,4.0,0.0,4.0,0.0,0.0
+9. Scotland - Central Belt,Scottish Borders,10,0.0,0.0,4.0,0.0,0.0
+9. Scotland - Central Belt,Scottish Borders,11,0.0,0.0,4.0,0.0,0.0
+9. Scotland - Central Belt,Scottish Borders,12,0.0,0.0,4.0,0.0,0.0
+9. Scotland - Central Belt,Scottish Borders,13,0.0,0.0,4.0,0.0,0.0
+9. Scotland - Central Belt,Scottish Borders,14,0.0,0.0,4.0,0.0,0.0
+9. Scotland - Central Belt,Scottish Borders,15,0.0,0.0,4.0,0.0,0.0
+9. Scotland - Central Belt,Dumfries & Galloway,1,0.0,0.0,1.0,1.0,1.0
+9. Scotland - Central Belt,Dumfries & Galloway,2,0.0,0.0,1.0,1.0,1.0
+9. Scotland - Central Belt,Dumfries & Galloway,3,0.0,0.0,1.0,1.0,1.0
+9. Scotland - Central Belt,Dumfries & Galloway,4,0.0,0.0,1.0,1.0,1.0
+9. Scotland - Central Belt,Dumfries & Galloway,5,0.0,0.0,1.0,1.0,1.0
+9. Scotland - Central Belt,Dumfries & Galloway,6,0.0,0.0,1.0,1.0,1.0
+9. Scotland - Central Belt,Dumfries & Galloway,7,0.0,0.0,1.0,1.0,1.0
+9. Scotland - Central Belt,Dumfries & Galloway,8,0.0,0.0,1.0,1.0,1.0
+9. Scotland - Central Belt,Dumfries & Galloway,9,1.0,0.0,1.0,1.0,1.0
+9. Scotland - Central Belt,Dumfries & Galloway,10,0.0,0.0,1.0,1.0,1.0
+9. Scotland - Central Belt,Dumfries & Galloway,11,0.0,0.0,1.0,1.0,1.0
+9. Scotland - Central Belt,Dumfries & Galloway,12,0.0,0.0,1.0,1.0,1.0
+9. Scotland - Central Belt,Dumfries & Galloway,13,1.0,0.0,1.0,1.0,1.0
+9. Scotland - Central Belt,Dumfries & Galloway,14,1.0,0.0,1.0,1.0,1.0
+9. Scotland - Central Belt,Dumfries & Galloway,15,0.0,0.0,1.0,1.0,1.0
+10. Scotland - Highlands & Islands,Aberdeenshire,1,0.0,0.0,12.0,0.0,1.0
+10. Scotland - Highlands & Islands,Aberdeenshire,2,0.0,0.0,12.0,0.0,1.0
+10. Scotland - Highlands & Islands,Aberdeenshire,3,0.0,0.0,12.0,0.0,1.0
+10. Scotland - Highlands & Islands,Aberdeenshire,4,0.0,0.0,12.0,0.0,1.0
+10. Scotland - Highlands & Islands,Aberdeenshire,5,0.0,0.0,12.0,0.0,1.0
+10. Scotland - Highlands & Islands,Aberdeenshire,6,0.0,0.0,12.0,0.0,1.0
+10. Scotland - Highlands & Islands,Aberdeenshire,7,0.0,0.0,12.0,0.0,1.0
+10. Scotland - Highlands & Islands,Aberdeenshire,8,0.0,0.0,12.0,0.0,1.0
+10. Scotland - Highlands & Islands,Aberdeenshire,9,0.0,0.0,12.0,0.0,1.0
+10. Scotland - Highlands & Islands,Aberdeenshire,10,12.0,0.0,12.0,0.0,1.0
+10. Scotland - Highlands & Islands,Aberdeenshire,11,0.0,0.0,12.0,0.0,1.0
+10. Scotland - Highlands & Islands,Aberdeenshire,12,0.0,0.0,12.0,0.0,1.0
+10. Scotland - Highlands & Islands,Aberdeenshire,13,0.0,0.0,12.0,0.0,1.0
+10. Scotland - Highlands & Islands,Aberdeenshire,14,1.0,0.0,12.0,0.0,1.0
+10. Scotland - Highlands & Islands,Aberdeenshire,15,0.0,0.0,12.0,0.0,1.0
+10. Scotland - Highlands & Islands,Angus,1,0.0,0.0,5.0,0.0,2.0
+10. Scotland - Highlands & Islands,Angus,2,0.0,0.0,5.0,0.0,2.0
+10. Scotland - Highlands & Islands,Angus,3,0.0,0.0,5.0,0.0,2.0
+10. Scotland - Highlands & Islands,Angus,4,0.0,0.0,5.0,0.0,2.0
+10. Scotland - Highlands & Islands,Angus,5,0.0,0.0,5.0,0.0,2.0
+10. Scotland - Highlands & Islands,Angus,6,0.0,0.0,5.0,0.0,2.0
+10. Scotland - Highlands & Islands,Angus,7,0.0,0.0,5.0,0.0,2.0
+10. Scotland - Highlands & Islands,Angus,8,0.0,0.0,5.0,0.0,2.0
+10. Scotland - Highlands & Islands,Angus,9,0.0,0.0,5.0,0.0,2.0
+10. Scotland - Highlands & Islands,Angus,10,0.0,0.0,5.0,0.0,2.0
+10. Scotland - Highlands & Islands,Angus,11,5.0,0.0,5.0,0.0,2.0
+10. Scotland - Highlands & Islands,Angus,12,0.0,0.0,5.0,0.0,2.0
+10. Scotland - Highlands & Islands,Angus,13,0.0,0.0,5.0,0.0,2.0
+10. Scotland - Highlands & Islands,Angus,14,2.0,0.0,5.0,0.0,2.0
+10. Scotland - Highlands & Islands,Angus,15,0.0,0.0,5.0,0.0,2.0
+10. Scotland - Highlands & Islands,Highlands & Inverness,1,0.0,0.0,5.0,0.0,1.0
+10. Scotland - Highlands & Islands,Highlands & Inverness,2,0.0,0.0,5.0,0.0,1.0
+10. Scotland - Highlands & Islands,Highlands & Inverness,3,0.0,0.0,5.0,0.0,1.0
+10. Scotland - Highlands & Islands,Highlands & Inverness,4,0.0,0.0,5.0,0.0,1.0
+10. Scotland - Highlands & Islands,Highlands & Inverness,5,0.0,0.0,5.0,0.0,1.0
+10. Scotland - Highlands & Islands,Highlands & Inverness,6,0.0,0.0,5.0,0.0,1.0
+10. Scotland - Highlands & Islands,Highlands & Inverness,7,0.0,0.0,5.0,0.0,1.0
+10. Scotland - Highlands & Islands,Highlands & Inverness,8,0.0,0.0,5.0,0.0,1.0
+10. Scotland - Highlands & Islands,Highlands & Inverness,9,0.0,0.0,5.0,0.0,1.0
+10. Scotland - Highlands & Islands,Highlands & Inverness,10,0.0,0.0,5.0,0.0,1.0
+10. Scotland - Highlands & Islands,Highlands & Inverness,11,5.0,0.0,5.0,0.0,1.0
+10. Scotland - Highlands & Islands,Highlands & Inverness,12,0.0,0.0,5.0,0.0,1.0
+10. Scotland - Highlands & Islands,Highlands & Inverness,13,0.0,0.0,5.0,0.0,1.0
+10. Scotland - Highlands & Islands,Highlands & Inverness,14,1.0,0.0,5.0,0.0,1.0
+10. Scotland - Highlands & Islands,Highlands & Inverness,15,0.0,0.0,5.0,0.0,1.0
+11. Northern Ireland & Isle of Man,Northern Ireland,1,0.0,0.0,37.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Northern Ireland,2,0.0,0.0,37.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Northern Ireland,3,0.0,0.0,37.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Northern Ireland,4,0.0,0.0,37.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Northern Ireland,5,0.0,0.0,37.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Northern Ireland,6,0.0,0.0,37.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Northern Ireland,7,0.0,0.0,37.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Northern Ireland,8,15.0,0.0,37.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Northern Ireland,9,16.0,0.0,37.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Northern Ireland,10,6.0,0.0,37.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Northern Ireland,11,0.0,0.0,37.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Northern Ireland,12,0.0,0.0,37.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Northern Ireland,13,0.0,0.0,37.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Northern Ireland,14,0.0,0.0,37.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Northern Ireland,15,0.0,0.0,37.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Isle of Man,1,0.0,0.0,2.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Isle of Man,2,0.0,0.0,2.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Isle of Man,3,0.0,0.0,2.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Isle of Man,4,0.0,0.0,2.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Isle of Man,5,0.0,0.0,2.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Isle of Man,6,0.0,0.0,2.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Isle of Man,7,0.0,0.0,2.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Isle of Man,8,0.0,0.0,2.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Isle of Man,9,0.0,0.0,2.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Isle of Man,10,0.0,0.0,2.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Isle of Man,11,2.0,0.0,2.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Isle of Man,12,0.0,0.0,2.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Isle of Man,13,0.0,0.0,2.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Isle of Man,14,0.0,0.0,2.0,0.0,0.0
+11. Northern Ireland & Isle of Man,Isle of Man,15,0.0,0.0,2.0,0.0,0.0
